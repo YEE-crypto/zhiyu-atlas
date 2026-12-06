@@ -4,7 +4,7 @@
 
 一道知乎问题有上千条回答时，怎么找到值得细读的另一种观点？知屿把回答画成可以筛选的气泡，点开一颗就能在知识树里对照同类观点。把喜欢的回答收进自己的宇宙，还可以沿着星星之间的连线，找到另一道题里谈过同一件事的人。
 
-**[🌐 在线免安装体验](https://YOUR-GITHUB-USERNAME.github.io/zhiyu/)**　GitHub Pages 地址占位，推送仓库并启用 Pages 后生效。
+**[🌐 在线免安装体验](https://yee-crypto.github.io/zhiyu-atlas/)**　打开即可体验三道样本题和演示宇宙。
 
 | 流派气泡沙盘 | 三维观点知识树 | 跨问题个人知识宇宙 |
 | --- | --- | --- |
@@ -36,7 +36,7 @@
 
 快照采集于 2026 年 12 月 5 日。第一题在默认筛选下有 91 条候选，分为 50 条和 41 条两批。表格计数表示实际收录量，这三道题的接口快照均未提供问题总回答数。
 
-在自己的仓库发布时，把首页占位链接换成实际的 Pages 地址。推送到 GitHub 后，到 **Settings → Pages → Deploy from a branch**，选择含源码的分支和 **`/(root)`**，保存并等待部署完成。仓库首页会进入静态阅读器。[GitHub Pages 发布源配置](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+在自己的仓库发布时，把顶部体验链接换成实际的 Pages 地址。GitHub Pages 使用 **`main`** 分支的 **`/(root)`** 作为发布源，站点首页会进入静态阅读器。[GitHub Pages 发布源配置](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 ### 方式二 · 在 Chrome 或 Edge 里打开真实知乎问题
 
