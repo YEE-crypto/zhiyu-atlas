@@ -1,0 +1,273 @@
+{
+  "question": {
+    "id": "52123221",
+    "title": "有哪些适合python入门级别的练手项目?",
+    "url": "https://www.zhihu.com/question/52123221",
+    "total": null
+  },
+  "answers": [
+    {
+      "id": "173895483",
+      "questionId": "52123221",
+      "questionTitle": "有哪些适合python入门级别的练手项目?",
+      "url": "https://www.zhihu.com/question/52123221/answer/173895483",
+      "author": "",
+      "text": "参见回答 Python新手（有一定的编程基础），不知各位是否有一些适合Python新手的练手项目可以推荐？- Crossin 的回答",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "从选题清单找灵感",
+      "tags": [
+        "新手选题",
+        "Crossin"
+      ],
+      "charCount": 58,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "参考新手选题问答"
+    },
+    {
+      "id": "129071540",
+      "questionId": "52123221",
+      "questionTitle": "有哪些适合python入门级别的练手项目?",
+      "url": "https://www.zhihu.com/question/52123221/answer/129071540",
+      "author": "",
+      "text": "要实用性，你可以自己给自己写Python脚本，或者学习一下爬虫，关于网站，这里推荐xlzd的博客 博客地址： http://xlzd.me",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "按实际用途开发",
+      "tags": [
+        "自用脚本",
+        "爬虫"
+      ],
+      "charCount": 58,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "给自己写实用脚本"
+    },
+    {
+      "id": "1151820085",
+      "questionId": "52123221",
+      "questionTitle": "有哪些适合python入门级别的练手项目?",
+      "url": "https://www.zhihu.com/question/52123221/answer/1151820085",
+      "author": "",
+      "text": "学软件开发的都知道实战项目对于学好一门语言是很重要的。在这里推荐几个 Python实战项目希望能对你有所帮助。 项目1.Python 图片转字符画 本课程用 50 行 Python 代码完成图片转字符画小工具。通过本实验将学习到 Linux 命令行操作，Python 基础，pillow 库的使用，argparse 库的使用。本课程难度简单，属于 Python 中基础课程。 项目2.200 行 Python 代码实现2048 本实验仅用200行的 python 代码完成2048小游戏的编写。通过本…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "照实例复现作品",
+      "tags": [
+        "字符画",
+        "Pillow",
+        "命令行"
+      ],
+      "charCount": 216,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "把图片转成字符画"
+    },
+    {
+      "id": "3387029109",
+      "questionId": "52123221",
+      "questionTitle": "有哪些适合python入门级别的练手项目?",
+      "url": "https://www.zhihu.com/question/52123221/answer/3387029109",
+      "author": "华为云开发者联盟",
+      "text": "Python作为一门广泛应用的编程语言，对于初学者来说，通过实际项目的练习是提高编程技能的有效途径之一。在这篇文章中，我们将介绍一些适合Python初学者的练手项目，这些项目循序渐进，有助于深入理解Python的各个方面。 一.学习Python需要掌握的技能成为Python高手需要一定的时间和实践，但以下是一些建议，可以帮助你更快入门并提高技能： [图片] 学习基础知识： - 了解Python的基本语法、数据类型、控制流等。 - 学习函数、模块和包…",
+      "votes": 0,
+      "answerSource": "问题回答摘要",
+      "votesCapturedAt": "2026-12-05T07:34:24+00:00",
+      "group": "从基础练习起步",
+      "tags": [
+        "控制流",
+        "函数",
+        "模块"
+      ],
+      "charCount": 199,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从语法练到模块"
+    },
+    {
+      "id": "2533038852",
+      "questionId": "52123221",
+      "questionTitle": "有哪些适合python入门级别的练手项目?",
+      "url": "https://www.zhihu.com/question/52123221/answer/2533038852",
+      "author": "",
+      "text": "不管学习那门语言都希望能做出实际的东西来，这个实际的东西当然就是项目啦，不用多说大家都知道学编程语言一定要做项目才行。 这里整理了70个Python实战项目列表，都有完整且详细的教程，你可以从中选择自己想做的项目进行参考学习练手，你也可以从中寻找灵感去做自己的项目。 70个Python项目列表： 1、 【Python 图片转字符画】 2、 【200行Python代码实现2048】 3、 【Python3 实现火车票查询工具】 4、 【高德API+Python解决租…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "从选题清单找灵感",
+      "tags": [
+        "项目清单",
+        "完整教程"
+      ],
+      "charCount": 202,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从七十例中选题"
+    },
+    {
+      "id": "1700716171",
+      "questionId": "52123221",
+      "questionTitle": "有哪些适合python入门级别的练手项目?",
+      "url": "https://www.zhihu.com/question/52123221/answer/1700716171",
+      "author": "",
+      "text": "两个小案例分享给大家： 1、4天学会Python+微信小程序开发实战之拍卖平台（免费分享） 课件配套代码资料免费领取！！（私信我领取哦）4天学会Python+微信小程序开发实战之拍卖平台（免费分享）_哔哩哔哩 (゜-゜)つロ 干杯~-bilibili 基于微信小程序平台开发的的拍卖系统，项目主要分为圈子和拍卖两大部分业务，通过圈子进行信息交互和动态的管理提升用户粘性，结合企业和大V合作进行专项拍卖和宣传。系统包含了小程序、API、运营…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "按实际用途开发",
+      "tags": [
+        "微信小程序",
+        "拍卖系统"
+      ],
+      "charCount": 188,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "搭建小程序拍卖场"
+    },
+    {
+      "id": "2022145233",
+      "questionId": "52123221",
+      "questionTitle": "有哪些适合python入门级别的练手项目?",
+      "url": "https://www.zhihu.com/question/52123221/answer/2022145233",
+      "author": "一行玩python",
+      "text": "到底有多入门？练手归练手，如果只是懂个语法基础，还是先尝试写个猜拳游戏，这个是我带着少儿编程三、五节课就可以写出来 如果不是新手ython的进一步肯定会有分化，分化之后每个方向又重新成为入门级新手，精通一门再接着触类旁通 那python会分化哪些方向呢？有自动化办公、数据分析、爬虫、机器学习、自动化副业、趣味python等等方向 一行之前总结过自己分享的一些简单入门级练手项目如下图所示，具体内容和项目放在文末 [图片] Pytho…",
+      "votes": 1,
+      "answerSource": "问题回答摘要",
+      "votesCapturedAt": "2026-12-05T07:34:24+00:00",
+      "group": "从基础练习起步",
+      "tags": [
+        "猜拳游戏",
+        "语法练习"
+      ],
+      "charCount": 196,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "先写猜拳游戏"
+    },
+    {
+      "id": "2243950790",
+      "questionId": "52123221",
+      "questionTitle": "有哪些适合python入门级别的练手项目?",
+      "url": "https://www.zhihu.com/question/52123221/answer/2243950790",
+      "author": "",
+      "text": "不管学习哪门语言都要做出实际的东西来，这个实际的东西就是项目 [图片] 这里整理了70个Python实战项目列表，都有完整且详细的教程，你可以从中选择自己想做的项目进行参考学习练手，你也可以从中寻找灵感去做自己的项目。 70个python练手项目列表： 1、【Python 图片转字符画】 2、【200行Python代码实现2048】 3、【Python3 实现火车票查询工具】 4、【高德API+Python解决租房问题】 5、【Python3色情图片识别】 6、【Python 破解验证…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "从选题清单找灵感",
+      "tags": [
+        "项目清单",
+        "高德API",
+        "租房工具"
+      ],
+      "charCount": 207,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从清单挑租房工具"
+    },
+    {
+      "id": "2323450630",
+      "questionId": "52123221",
+      "questionTitle": "有哪些适合python入门级别的练手项目?",
+      "url": "https://www.zhihu.com/question/52123221/answer/2323450630",
+      "author": "",
+      "text": "前言： 不管学习哪门语言都要做出实际的东西来，这个实际的东西就是项目 [图片] 这里整理了70个Python实战项目列表，都有完整且详细的教程，你可以从中选择自己想做的项目进行参考学习练手，你也可以从中寻找灵感去做自己的项目。 70个python练手项目列表： 1、【Python 图片转字符画】 2、【200行Python代码实现2048】 3、【Python3 实现火车票查询工具】 4、【高德API+Python解决租房问题】 5、【Python3色情图片识别】 6、【Python …",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "从选题清单找灵感",
+      "tags": [
+        "火车票查询",
+        "项目清单"
+      ],
+      "charCount": 205,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "照清单做车票查询"
+    },
+    {
+      "id": "2195680868",
+      "questionId": "52123221",
+      "questionTitle": "有哪些适合python入门级别的练手项目?",
+      "url": "https://www.zhihu.com/question/52123221/answer/2195680868",
+      "author": "",
+      "text": "可以在游戏中练习敲代码，做项目",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "从基础练习起步",
+      "tags": [
+        "游戏化练习"
+      ],
+      "charCount": 14,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "在游戏中练代码"
+    },
+    {
+      "id": "2025295050",
+      "questionId": "52123221",
+      "questionTitle": "有哪些适合python入门级别的练手项目?",
+      "url": "https://www.zhihu.com/question/52123221/answer/2025295050",
+      "author": "",
+      "text": "一共有22个项目，下面介绍一下，这本书都有哪些项目： 1、Blockcode: A visual programming toolkit（可视化编程） [图片] 该项目主要通过龟图(turtle graphics)实现块语言，通过简单拖放创建图案，整个过程通过常用的Html、CSS和JavaScript来实现（每一个块由html元素组成，CSS用于设置样式，JavaScript时间处理器进行拖拽并修改参数）。属于图片编程的一种 2、A Continuous Integration System（持续集成系统） 持续集成（CI）系统是…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "照实例复现作品",
+      "tags": [
+        "海龟绘图",
+        "可视化编程"
+      ],
+      "charCount": 232,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "用海龟做积木编程"
+    },
+    {
+      "id": "2321844675",
+      "questionId": "52123221",
+      "questionTitle": "有哪些适合python入门级别的练手项目?",
+      "url": "https://www.zhihu.com/question/52123221/answer/2321844675",
+      "author": "",
+      "text": "今天编写了一个在线钱包程序，整个程序的登录部份，判断是否验证成功，不成功记录错误会次数，错误三次锁定帐户，并强制退出！",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "按实际用途开发",
+      "tags": [
+        "在线钱包",
+        "登录验证",
+        "账户锁定"
+      ],
+      "charCount": 53,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "给钱包加登录锁"
+    }
+  ],
+  "fetchedAt": "2026-12-05T09:28:15+00:00",
+  "scan": {
+    "pages": 1,
+    "partial": false,
+    "stopReason": "end",
+    "limit": 100,
+    "apiAnswerCount": 13,
+    "retainedAnswerCount": 12,
+    "excludedAnswerCount": 1,
+    "totalSource": "未提供"
+  },
+  "source": "知乎开放平台 · 随插件保存的回答快照",
+  "sourceKind": "snapshot",
+  "scanCount": 13,
+  "provenance": {
+    "excerpt": "知乎官方问题回答分页与同题回答搜索摘要",
+    "metrics": "赞同数来自匹配的原文链接，以 votesCapturedAt 为准",
+    "capturedAt": "2026-12-05T09:28:15+00:00"
+  },
+  "curation": {
+    "method": "逐条按原始摘录整理",
+    "excludedIds": [
+      "2548821689"
+    ],
+    "exclusionReasons": {
+      "2548821689": "电影《人生大事》的上映宣传，与编程选题无关"
+    },
+    "previousAiLabeledCount": 13,
+    "previousAnalysisModel": "zhida-fast-1p5"
+  }
+}

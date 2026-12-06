@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local configuration and credentials
+.env*
+!.env.example
+*.pem
+*.key
+
+# Browser profiles
+BrowserProfile/
+browser-profile/
+user-data-dir/
+
+# Local archives and review materials
+*.zip
+先读-审核说明.md
+设计参考/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

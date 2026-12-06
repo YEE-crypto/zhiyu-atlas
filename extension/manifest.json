@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "知屿 · 知乎回答星图",
+  "version": "0.4.0",
+  "description": "在知乎问题页探索回答气泡和知识树，把值得重读的回答收藏进自己的知识宇宙。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy2kfk+zg4xL9dAvxeTfqxv8BCPr/0U2zbuRntizi6B8PXSuJfSEtcrHkTzwkHNCoOQ9TfIrjJk1tMViwXxiO3yZcMu4S7eg0tvmIMNXeK8wFhFKWecdpBRwIWqmEjIvLWxm+dNQ779BtTypQ/s8cxNP8B95+EdPy2b5jGb1HPt33E7zMBmxqMg48oihaFX2waCYfgv8KzPYlbbzBpJE7V9bVQ1jlnvsf2RI5zGmFwcMUO3GRfNP7h10X7mXYUmMSSUxcun8JEKbRqzHGJPDYjO8n4u4MY1Fb9Pz+2U+w2ZjuoFe7IIK2BrNWUxe/AjPto1gFo6vcXqWUxsRln1L+hQIDAQAB",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": {"service_worker": "worker.js"},
+  "icons": {"16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png"},
+  "action": {"default_title": "知屿 · 打开星图"},
+  "content_scripts": [{
+    "matches": ["https://www.zhihu.com/*", "https://zhihu.com/*"],
+    "js": ["model.js", "space-layout.js", "space-view.js", "ui.js", "app.js", "content.js"],
+    "run_at": "document_idle"
+  }],
+  "web_accessible_resources": [{
+    "resources": ["ui.css"],
+    "matches": ["https://www.zhihu.com/*", "https://zhihu.com/*"]
+  }]
+}

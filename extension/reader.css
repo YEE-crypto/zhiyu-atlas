@@ -1,0 +1,35 @@
+:root {
+  color-scheme: dark;
+  font: 15px/1.55 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  color: #e8e9e3;
+  background: #131516;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(960px,90%); margin: auto; padding-bottom: 60px; }
+header { display: flex; align-items: center; gap: 9px; height: 68px; border-bottom: 1px solid #ffffff15; }
+header strong { font-size: 18px; font-weight: 550; letter-spacing: .12em; }
+.symbol { color: #ddd8c7; }
+button, a, input { font: inherit; }
+button { cursor: pointer; }
+header button { margin-left: auto; padding: 7px 13px; border: 1px solid #ffffff24; border-radius: 20px; background: transparent; color: #cfcec7; font-size: 13px; }
+section { max-width: 620px; margin: clamp(58px,12vh,136px) auto 0; }
+h1 { margin: 0 0 30px; font-size: clamp(27px,4.4vw,44px); font-weight: 500; letter-spacing: .02em; line-height: 1.35; }
+label, h2 { display: block; font-size: 13px; color: #b3b4ad; font-weight: 500; margin: 0 0 9px; }
+.row { display: flex; gap: 8px; }
+input { flex: 1; min-width: 0; padding: 12px 14px; background: #1b1d1e; color: #f0f0eb; border: 1px solid #ffffff22; border-radius: 7px; }
+.row button { border: 0; border-radius: 7px; padding: 0 17px; background: #d9dacf; color: #20231e; font-weight: 550; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid #c7c9bb; outline-offset: 3px; }
+button:hover, a:hover { filter: brightness(1.15); }
+#error { color: #e2b7a0; margin: 8px 0 0; }
+#error:empty { display: none; }
+h2 { margin-top: 41px; }
+#examples > div { display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid #ffffff14; }
+#examples button { background: none; border: 0; padding: 0; text-align: left; line-height: 1.55; color: #d1d2cb; }
+#examples a { margin-left: auto; color: #a0a29b; font-size: 12px; white-space: nowrap; text-decoration: none; }
+#examples a:hover { text-decoration: underline; }
+@media(max-width:520px) {
+  .row { flex-direction: column; }
+  .row button { min-height: 44px; }
+  #examples > div { align-items: flex-start; }
+}

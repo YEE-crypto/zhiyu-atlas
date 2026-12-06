@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>知屿 · 知乎回答星图</title>
+  <link rel="icon" href="icons/48.png"><link rel="stylesheet" href="reader.css">
+  <script defer src="model.js"></script><script defer src="space-layout.js"></script>
+  <script defer src="space-view.js"></script><script defer src="ui.js"></script>
+  <script defer src="reader-platform.js"></script>
+  <script defer src="app.js"></script><script defer src="reader.js"></script>
+</head>
+<body class="zx-reader">
+  <main>
+    <header><span class="symbol" aria-hidden="true">✦</span><strong>知屿</strong><button id="universe">我的知识宇宙</button></header>
+    <section>
+      <h1>想读哪道知乎问题？</h1>
+      <form id="open-question">
+        <label for="question-url">知乎问题链接</label>
+        <div class="row"><input id="question-url" type="text" placeholder="https://www.zhihu.com/question/…" required><button type="submit">看回答气泡 ↗</button></div>
+        <p role="alert" id="error"></p>
+      </form>
+      <h2>试试这些问题</h2>
+      <div id="examples"></div>
+    </section>
+  </main>
+</body></html>

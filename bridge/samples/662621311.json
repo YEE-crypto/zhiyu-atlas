@@ -1,0 +1,1079 @@
+{
+  "question": {
+    "id": "662621311",
+    "title": "自学Python,想找点简单的小项目练手,该从哪找?",
+    "url": "https://www.zhihu.com/question/662621311",
+    "total": null
+  },
+  "answers": [
+    {
+      "id": "87561710155",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/87561710155",
+      "author": "",
+      "text": "一位热衷于为开发者提供优质项目的开发者为你精送了一份优秀 Python 开源项目推荐。对比了 GitHub 上 5000 份 Python 开源之后，选出了 36 个平均 Star 数超过 1600 的 repo， 非常值得你学习借鉴。 下面是完整列表： 1. Manim - Mathematical Animation Engine [图片] Manim 是解释性数学视频的动画引擎。用于以编程方式创建精确的动画，如 3Blue1Brown 的视频中所展示的样例。 https://github.com/3b1b/manim 2. XSStrike [图片] XSStrike 是一个 Cr…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "从开源仓库找项目",
+      "tags": [
+        "Manim",
+        "数学动画",
+        "GitHub"
+      ],
+      "charCount": 241,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从数学动画库入手"
+    },
+    {
+      "id": "1958610053864067773",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1958610053864067773",
+      "author": "人邮异步社区",
+      "text": "可以从这本《Python极客项目编程（第2版）》里找简单的小项目练手。书中有15个富有创造性的完整编程项目！探索Python的各类应用。 [图片] 本书相比上一版进行了如下修订：（1）新增 替换5个全新项目，紧跟前沿热点 （2）基于Python 3.9全面更新所有项目 （3）采用更新、更实用的Python方法和算法 （4）使用Anaconda简化Python安装 （5）简化硬件项目的组装过程，专注于Python编程 书中有哪些有趣的小项目练手？● 使用海龟绘图法绘制复…",
+      "votes": 2,
+      "answerSource": "问题回答摘要",
+      "votesCapturedAt": "2026-12-05T07:34:56+00:00",
+      "group": "跟教材与课程复做",
+      "tags": [
+        "极客项目编程",
+        "海龟绘图"
+      ],
+      "charCount": 200,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "照书用海龟绘图"
+    },
+    {
+      "id": "1918592663264929412",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1918592663264929412",
+      "author": "",
+      "text": "尽管这个问题关注不多，我还是要答复一下。咱们不争点赞，关注，收藏。只是为了写东西。 一、适合初学者的简单小项目类型在寻找项目时，建议选择以下几种类型的小项目，适合 Python 初学者： 后面有例子 1、命令行工具： 示例：计算器、单位转换器、待办事项列表（To-Do List）。特点：专注于基础语法、输入输出、条件语句和循环。技能点：input() 函数、条件语句、循环、基本函数。 2、文本处理程序： 示例：单词计数器、文本加…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "从小功能逐级练习",
+      "tags": [
+        "单位转换",
+        "命令行",
+        "条件判断"
+      ],
+      "charCount": 172,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "写单位转换工具"
+    },
+    {
+      "id": "3600598591",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3600598591",
+      "author": "",
+      "text": "时间序列信号处理系列-基于Python的同步压缩变换 时频分析方法使用时-频域联合分布描述 时间序列信号的瞬态特征，并通过瞬时频率估计来表征信号的特征频率随时间变化的趋势，在时间序列信号处理中得到了广泛的应用。STFT 和WT等常用的时频分析方法时频分辨率较低，而且对于多分量时变信号的匹配效果不佳；WVD对噪声的鲁棒性不足且对于多分量时变信号存在交叉干扰项；EMD及其改进方法缺乏数学理论支撑，并存在端点效应和模态混叠…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "用数据课题练建模",
+      "tags": [
+        "同步压缩变换",
+        "时间序列",
+        "时频分析"
+      ],
+      "charCount": 198,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "做时频信号分析"
+    },
+    {
+      "id": "23126670878",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/23126670878",
+      "author": "",
+      "text": "参考这个AI项目： https://levelup.gitconnected.com/building-porter-your-personal-ai-assistant-with-memory-using-ollamas-llama3-1-efb32b80c129 完整代码参考： Chatbot-Porter---Your-Personal-AI-Assistant/Porter Your Personal AI Assistant at main · mdmonsurali/Chatbot-Porter---Your-Personal-AI-Assistant [图片] 这篇文章介绍了如何使用Ollama的llama3.1和llama3.2模型以及Streamlit UI创建一个名为Porter的个人AI助手。文章详细描述了Porter的开发过程，涵盖了其记忆系统、多模型支持和灵活的推理设置等功能。文章通过简洁易懂的…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "从开源仓库找项目",
+      "tags": [
+        "Ollama",
+        "Streamlit",
+        "记忆系统"
+      ],
+      "charCount": 357,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "复现带记忆的助手"
+    },
+    {
+      "id": "3574062781",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3574062781",
+      "author": "mldong666",
+      "text": "可以找开源项目下来跑跑，比如这套快速开发框架的Flask版本 [文章: 开源啦！！！轻量级工作流引擎管理系统]",
+      "votes": 2,
+      "answerSource": "问题回答摘要",
+      "votesCapturedAt": "2026-12-05T07:34:56+00:00",
+      "group": "从开源仓库找项目",
+      "tags": [
+        "Flask",
+        "工作流引擎"
+      ],
+      "charCount": 46,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "跑通开源工作流"
+    },
+    {
+      "id": "120366863035",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/120366863035",
+      "author": "Hack101",
+      "text": "三个途径 小项目（快速入门）• 计算器 / 记事本（GUI 入门） • 随机密码生成器（字符串操作） • 爬取知乎热榜（requests + BeautifulSoup） 进阶项目（提升实战能力）• B 站视频下载器（解析 + 多线程） • 股票数据分析（pandas + matplotlib） • Flask 个人博客（Web 开发） 项目资源• GitHub 开源合集：https://github.com/practical-tutorials/project-based-learning • 练习编程逻辑：https://www.codewars.com/ 核心建议：少看教程，多写代码，遇到…",
+      "votes": 18,
+      "answerSource": "问题回答摘要",
+      "votesCapturedAt": "2026-12-05T07:34:56+00:00",
+      "group": "从小功能逐级练习",
+      "tags": [
+        "图形界面",
+        "Flask",
+        "个人博客"
+      ],
+      "charCount": 224,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从记事本练到博客"
+    },
+    {
+      "id": "3575581040",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3575581040",
+      "author": "",
+      "text": "就如我之前写的回答一样，首先，优选感兴趣的Python项目。其次，你可以尝试开发综合性较强的项目，如带有图形界面和联网功能的网络游戏。在写游戏的过程中，你能熟悉常用的标准库和Pygame等第三方库，学习很多有用的数据结构和算法，理解游戏代码如何进行抽象和复用，提升代码模块化拆分的能力，明白工厂模式等多个设计模式和MVC、MVVM等架构，了解客户端与服务器之间的通信原理并做开发和部署，领悟数据库的设计及运维，提高绘…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "从小功能逐级练习",
+      "tags": [
+        "Pygame",
+        "网络通信",
+        "模块拆分"
+      ],
+      "charCount": 193,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "用联网游戏练架构"
+    },
+    {
+      "id": "1942595896941470437",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1942595896941470437",
+      "author": "",
+      "text": "学习 Python 最好的方式是从项目入手，在项目中学习和巩固，大多数项目可以从GitHub寻找，其实百度也可以搜索出一堆项目。 鉴于小白应该学习Python的最基本的语法，推荐一个网站：Python3 教程 | 菜鸟教程 这里面有很多关于Python基础的知识，示例如下图。 [图片] 下面我也为小白们整理了一些最基本的Python程序设计jupyter笔记，下载就可查看可运行：通过网盘分享的文件：Python语言基础.ipynb链接: https://pan.baidu.com/s/1_K3e1Xgx8StgfNY_RFfd2A 提取码: dgpq…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "跟教材与课程复做",
+      "tags": [
+        "Jupyter",
+        "语法练习",
+        "菜鸟教程"
+      ],
+      "charCount": 240,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "运行基础语法笔记"
+    },
+    {
+      "id": "1941443968341644594",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1941443968341644594",
+      "author": "",
+      "text": "按照这个来，我估计一天也就速成了。自己整理的代码及注释，还有示例数据可分享~ 项目：kaggle泰坦尼克生存问题 1️⃣首先，我们按照这个方法在自己电脑上安装运行的工具： 一朵苞米花，公众号：一朵苞米花Python零基础入门之Jupyter Notebook安装及使用 2️⃣其次，我们用一个经典的分类预测问题熟悉一下机器学习建模的流程： Python分类预测建模（附完整过程及代码，Titanic+随机森林） 3️⃣接下来，我们进行参数优化…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "用数据课题练建模",
+      "tags": [
+        "随机森林",
+        "Kaggle",
+        "机器学习"
+      ],
+      "charCount": 192,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "泰坦尼克生存预测"
+    },
+    {
+      "id": "116904136347",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/116904136347",
+      "author": "",
+      "text": "随着 Python 语言的流行，越来越多的人加入到了 Python 的大家庭中。为什么这么多人学 Python ？我要喊出那句话了：“人生苦短，我用 Python！”，正是因为语法简单、容易学习，所以 Python 深受大家喜爱。（Python！Python！Python！） Python 初学者在迈过安装编程环境和基本语法的门槛 ，准备大展身手的时候，可能突然就会进入迷茫期：不知道做些什么、再学些什么。然后对编程的兴趣就会慢慢消退，找不到坚持下去的理由，从而…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "从小功能逐级练习",
+      "tags": [
+        "语法入门",
+        "项目选题"
+      ],
+      "charCount": 196,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "跨过语法后的迷茫"
+    },
+    {
+      "id": "3574256889",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3574256889",
+      "author": "360FLIP",
+      "text": "一般练手都是从自己实现个人博客的CMS开始。 市面上的一些Django和Flask的书籍也都是从这个角度去撰写。 写的过程中再把各种中间件用起来，比如mysql，redis，celery，各种mq 代码写完，部署到云服务器上，日常把自己的收获写出来发布在上边，基本明眼人一看是实实在在做了一些东西的，从项目展示和个人文档习惯都是一目了然。 有了这一套经验，差不多就能面python的WEB开发职位了。 [图片]",
+      "votes": 5,
+      "answerSource": "问题回答摘要",
+      "votesCapturedAt": "2026-12-05T07:34:56+00:00",
+      "group": "从小功能逐级练习",
+      "tags": [
+        "Django",
+        "个人博客",
+        "云部署"
+      ],
+      "charCount": 185,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "部署个人博客系统"
+    },
+    {
+      "id": "20181137388",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/20181137388",
+      "author": "",
+      "text": "自学Python并通过小项目来巩固知识是一个很好的学习方法。以下是一些建议，可以帮助你找到适合入门阶段的小项目： 1. **在线编程平台**： - **LeetCode**：提供算法题和数据结构的练习，适合锻炼编程思维。 - **HackerRank**：有各种编程挑战，包括Python特定的问题。 - **Codecademy**：提供互动式的编程课程和项目。 - **Exercism**：提供代码练习和导师反馈，适合初学者。 2. **个人项目**： - **自动化脚本**：编写脚本来自…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "到社区平台找练习",
+      "tags": [
+        "Exercism",
+        "导师反馈",
+        "算法题"
+      ],
+      "charCount": 182,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "找带导师的练习"
+    },
+    {
+      "id": "14657921853",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/14657921853",
+      "author": "",
+      "text": "很多的小伙伴都在说学习Python之后确实也是找不到企业级别的实战项目，确实也是没有错，现在的网上的项目确实也是大部分几乎都是有问题的了，并且现在想要做好Python确实也是难度不小了。 Python爬虫实战项目",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "从小功能逐级练习",
+      "tags": [
+        "爬虫",
+        "实战项目"
+      ],
+      "charCount": 101,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从爬虫实战入手"
+    },
+    {
+      "id": "120826124659",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/120826124659",
+      "author": "",
+      "text": "一、适合初学者的项目方向1. 简单工具类 计算器：实现加减乘除、括号优先级。 待办事项列表（To-Do List）：命令行版本，支持增删改查任务。 单位转换器：如温度（℃↔℉）、货币换算（调用API）。 文件整理工具：自动将文件按后缀分类到不同文件夹。 2. 小游戏 猜数字游戏：随机生成数字，用户猜测并提示大小。 井字棋（Tic-Tac-Toe）：双人对战或简单AI。 文字冒险游戏：通过选择分支推动剧情。 贪吃蛇/扫雷：用Pygame库实现图…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "从日常需求立项",
+      "tags": [
+        "文件分类",
+        "单位转换",
+        "待办事项"
+      ],
+      "charCount": 174,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "按后缀整理文件"
+    },
+    {
+      "id": "1940546259694907915",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1940546259694907915",
+      "author": "硅屿",
+      "text": "学习 Python 最好的方式就是“项目驱动”，在项目中学习和巩固，大多数项目可以从 GitHub 寻找，其实百度也可以搜索出一堆项目。对于 Python 的学习我也回答了很多次了，在这里给一些小小的学习建议与练手项目：一、入门基础 [图片] 基础语法变量变量类型List（列表）：append、sort、index 、pop、insert 等方法使用 Dict（字典）：clear、copy、items、keys、pop、get 等方法使用 Str（字符串）：格式化字符串、字符串按索引取片段等操作…",
+      "votes": 8,
+      "answerSource": "问题回答摘要",
+      "votesCapturedAt": "2026-12-05T07:34:56+00:00",
+      "group": "从开源仓库找项目",
+      "tags": [
+        "GitHub",
+        "列表",
+        "字典"
+      ],
+      "charCount": 207,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "找仓库练容器操作"
+    },
+    {
+      "id": "6322477009",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/6322477009",
+      "author": "",
+      "text": "这些的项目，确实也是非常的值得你学习了，那么在这里我想要说的就是，想要做项目的话，首先就是一定要把Python的基础打牢靠，就和小孩先去学走然后再跑一样，只有基础打牢靠之后，你再去整项目，这样整的话确实不会出什么问题了，与此同时的就是关于项目确实可以回提高自己的实战的能力和经验，但是一定要记得自己可以掌握Python的项目，否则先不要做项目，因为会出各种的问题，自己又解决不了，最后导致崩溃放弃。 [图片]",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 186,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从小功能逐级练习",
+      "caption": "按能力选项目",
+      "tags": [
+        "基础语法",
+        "项目难度"
+      ]
+    },
+    {
+      "id": "1966159292357906606",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1966159292357906606",
+      "author": "",
+      "text": "上周六我对着手机相册崩溃了 ——3000 多张照片混在一起，有去年的旅行照、上个月的外卖截图、还有闺蜜发的搞笑表情包，想找张生日照翻了 20 分钟还没找到；晚上点外卖，为了凑满 50 减 20，对着菜单算 “加个烤肠够不够？再加个卤蛋呢？” 算得脑壳疼，最后还多花了 8 块钱。 【教程领取方式在文末！！】 【教程领取方式在文末！！】 我跟程序员朋友吐槽这些 “破事”，他甩来一句：“你咋不用 Python 呢？5 分钟就能自动整理照…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 170,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从日常需求立项",
+      "caption": "自动整理照片",
+      "tags": [
+        "相册整理",
+        "自动化"
+      ]
+    },
+    {
+      "id": "1940545503864559206",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1940545503864559206",
+      "author": "",
+      "text": "找项目上github是最好的，各种开源项目随你挑。 个人想到的一些小项目可以用request写爬虫，能让你学习了解http协议的运行机制。 写后端服务可以学一下flask，不过现在有上位替代可以直接学fastapi，支持异步性能更好，更适合现在前后端分离架构。 然后Python最有前途的还是写AI，可以学一下dify之类的AI框架写点AI应用。",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 160,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从小功能逐级练习",
+      "caption": "用爬虫学协议",
+      "tags": [
+        "爬虫",
+        "HTTP协议",
+        "FastAPI"
+      ]
+    },
+    {
+      "id": "117813329089",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/117813329089",
+      "author": "",
+      "text": "今天为大家推荐一个Python从入门到进阶的实战案例合集，共计247个案例，185页内容。从此告别枯燥，60秒学会⼀个⼩例⼦，系统学习Python，从⼊门到⼤师。 文末领取完整资料 主要内容 01、感受python之美 用最短的代码实现。 02、python基础 主要总结Python常⽤内置函数；Python独有的语法特性、关键词 nonlocal, global等；内置数据结构包括：列表(list), 字典(dict), 集合(set), 元组(tuple) 以及相关的⾼级模块 coll…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 201,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "跟教材与课程复做",
+      "caption": "按案例学内置函数",
+      "tags": [
+        "内置函数",
+        "案例集",
+        "数据结构"
+      ]
+    },
+    {
+      "id": "2013970329857446339",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/2013970329857446339",
+      "author": "",
+      "text": "小项目的话，建议做小工具或者做个小网站，再一步一步扩展 小工具的话pyside或者pyqt 网站的话Django 再或者写爬虫脚本练练手，当然要爬正规的数据，千万不要越线",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 78,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从小功能逐级练习",
+      "caption": "从桌面工具起步",
+      "tags": [
+        "PySide",
+        "PyQt",
+        "Django"
+      ]
+    },
+    {
+      "id": "1966156350473106096",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1966156350473106096",
+      "author": "",
+      "text": "上周帮表妹改期末作业，她跟我吐槽：“姐，我这学期选了 5 门课，每天不是忘带课本，就是记错上课教室，作业截止日期更是记混了好几次，老师都找我谈话了！” 【教程领取方式在文末！！】 【教程领取方式在文末！！】 我一听就乐了，这不就是我大学时的状态嘛！后来我用 Python 做了个课程表提醒工具，到点自动弹窗提醒，还能显示作业截止时间，期末评 “创新实践作业” 时，老师还特意夸我 “把编程用到了生活里”。 [图片] 今天就教…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 169,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从日常需求立项",
+      "caption": "做课表弹窗提醒",
+      "tags": [
+        "课程表",
+        "定时提醒",
+        "截止日期"
+      ]
+    },
+    {
+      "id": "89719751587",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/89719751587",
+      "author": "",
+      "text": "如果还对人工智能感兴趣的话。可以去kaggle或者天池等平台打比赛，赢了还有奖金",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 38,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "用数据课题练建模",
+      "caption": "到天池打比赛",
+      "tags": [
+        "天池",
+        "Kaggle",
+        "数据竞赛"
+      ]
+    },
+    {
+      "id": "6253595892",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/6253595892",
+      "author": "",
+      "text": "看这本书吧。 《Python编程·从入门到实践》。 这本书详细的讲述了Python的基本语法，如基本的数据结构、程序流程控制语句、面向对象等等语法。 这本书还提供了一些适合初学者的项目。如利用PyGame开发一些简单的2D游戏、利用Matplotlib和Plotly实现数据可视化以及利用Django包创建Web应用程序等等。 这些项目都是非常基本的入门项目。 如果你想找计算机或互联网相关工作，你最好选择一个方向，比如游戏方向、Web方向、深度学习…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 203,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "跟教材与课程复做",
+      "caption": "跟书做二维游戏",
+      "tags": [
+        "从入门到实践",
+        "Pygame",
+        "数据可视化"
+      ]
+    },
+    {
+      "id": "3618534192",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3618534192",
+      "author": "",
+      "text": "简单 Python 小项目练手途径 1. GitHub 这是一个代码托管平台，有大量的开源项目，您可以通过搜索关键词“Python 简单项目”找到适合练手的项目。 - 优势：项目丰富多样，涵盖各种领域和难度级别。 - 注意事项：需要筛选适合自己水平的项目。 2. 在线编程学习网站 如菜鸟教程、W3Cschool 等，它们通常会提供一些简单的 Python 项目示例和练习。 - 特点：教程详细，适合初学者逐步学习。 - 示例：菜鸟教程中的 Python 基础项目练…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 188,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从开源仓库找项目",
+      "caption": "按难度筛选仓库",
+      "tags": [
+        "GitHub",
+        "关键词检索",
+        "项目难度"
+      ]
+    },
+    {
+      "id": "3579797057",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3579797057",
+      "author": "",
+      "text": "https://www.zhihu.com/question/661838175/answer/1990733711893877654?utm_psn=1991236150145357229",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 83,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "到社区平台找练习",
+      "caption": "转读站内回答",
+      "tags": [
+        "知乎问答",
+        "回答链接"
+      ]
+    },
+    {
+      "id": "3574190979",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3574190979",
+      "author": "",
+      "text": "以下是一些可以找到适合 Python 入门者练手的简单小项目的途径： 1. Github 这是一个代码托管平台，有大量的开源项目。您可以通过关键词搜索“Python 入门项目”“Python 简单练习项目”等，找到许多适合初学者的示例。例如，一些简单的文本处理项目、基础的数据可视化项目等。 2. 在线编程学习网站 像 LeetCode、Codewars 等，这些网站不仅提供算法练习，也有一些简单的 Python 项目挑战。比如用 Python 实现一个简单的计算器，…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 200,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "到社区平台找练习",
+      "caption": "从平台挑战练手",
+      "tags": [
+        "Codewars",
+        "LeetCode",
+        "项目挑战"
+      ]
+    },
+    {
+      "id": "50302147177",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/50302147177",
+      "author": "",
+      "text": "在线教程平台 - 菜鸟教程：提供了丰富的 Python 实例和项目，从基础语法练习到简单的应用开发，如 Web 开发、数据处理等，每个项目都有详细的代码解释和运行结果展示。 - 慕课网：有许多针对初学者的 Python 实战课程，课程中的项目通常具有明确的教学目标和步骤指导，例如用 Python 实现一个简单的音乐播放器等。 - CSDN：国内最大的技术社区之一，用户可以搜索到大量 Python 练手项目的文章和博客，还能与其他开发者交流项目经…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 192,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "跟教材与课程复做",
+      "caption": "跟课写音乐播放器",
+      "tags": [
+        "慕课网",
+        "音乐播放器"
+      ]
+    },
+    {
+      "id": "1957817986061698193",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1957817986061698193",
+      "author": "",
+      "text": "如果你已经有Python基础了。 办公自动化实战专栏，你可以看一下： Python办公自动化项目，B站最实用实战 实用的项目实战，越做才越有意思。 很多企业都会用得着的项目，以后工作可能会用得到。 这个学完之后，可以学习网络爬虫，一步一步丰富自己的开发经验。 [图片]",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 115,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "跟教材与课程复做",
+      "caption": "从办公课转向爬虫",
+      "tags": [
+        "办公自动化",
+        "网络爬虫"
+      ]
+    },
+    {
+      "id": "1943239839299376624",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1943239839299376624",
+      "author": "",
+      "text": "我这有，你可以看看视频 通过百度网盘分享的文件：python 链接: https://pan.baidu.com/s/1q7gkEUcqSPPZijF_iq9Vig?pwd=ts8a",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 75,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "跟教材与课程复做",
+      "caption": "跟网盘视频练习",
+      "tags": [
+        "视频教程",
+        "百度网盘"
+      ]
+    },
+    {
+      "id": "2101946227386598912",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/2101946227386598912",
+      "author": "",
+      "text": "先做个扫雷，做好发出来看看",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 12,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从小功能逐级练习",
+      "caption": "先写一版扫雷",
+      "tags": [
+        "扫雷",
+        "游戏开发"
+      ]
+    },
+    {
+      "id": "3623223742",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3623223742",
+      "author": "",
+      "text": "在Python学习的道路上，理论与实践相结合是掌握这门语言的关键。仅仅通过观看视频课程或阅读书籍来学习，往往容易陷入“学了就忘”的循环。因此，通过动手做一些小项目来巩固所学知识，不仅能够加深理解，还能激发学习的兴趣和动力。 对于正在家中自学Python的入门者来说，寻找合适的小项目练手可能会感到有些迷茫。本文将为你提供一系列建议和资源，帮助你踏上通过项目实践巩固Python知识的旅程。 一、明确学习目标与项目选择原…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 192,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从小功能逐级练习",
+      "caption": "先定练习目标",
+      "tags": [
+        "学习目标",
+        "项目选择"
+      ]
+    },
+    {
+      "id": "3574128347",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3574128347",
+      "author": "",
+      "text": "自己假设场景，实现起来看看效果",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 14,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从日常需求立项",
+      "caption": "自拟场景验证",
+      "tags": [
+        "场景设计",
+        "原型验证"
+      ]
+    },
+    {
+      "id": "1945238970951795426",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1945238970951795426",
+      "author": "",
+      "text": "网上有很多教程资源什么的 可以下载了自己尝试练习",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 23,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "跟教材与课程复做",
+      "caption": "下载教程动手试",
+      "tags": [
+        "教程练习"
+      ]
+    },
+    {
+      "id": "3574156785",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3574156785",
+      "author": "",
+      "text": "GitHub",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 6,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从开源仓库找项目",
+      "caption": "去开源仓库找题",
+      "tags": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "3574075636",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3574075636",
+      "author": "",
+      "text": "自己的需求就是最好的练手项目。 炒股的可以自己搭一个量化交易的框架。 买车的可以写个爬虫爬一下汽车门户网站的数据，然后自己做对比。 对网站感兴趣的可以自己搭一个小的网站或者信息管理系统之类的。 举一反三吧。 如果题主所谓的找练手小项目是指接商单的话，程序员客栈、猪八戒之类的可以去看看，不过从题目里自学、练手、简单之类的词汇来看，题主多半是难以达到接单要求的。",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 162,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从日常需求立项",
+      "caption": "抓车价做对比",
+      "tags": [
+        "汽车数据",
+        "爬虫",
+        "量化交易"
+      ]
+    },
+    {
+      "id": "2096888736017551483",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/2096888736017551483",
+      "author": "青雲",
+      "text": "答案不在项目清单里，在你每天重复做的那几件小事里。 网上那些练手项目清单大多长一个样，爬豆瓣、做个待办这些。它们的问题不是太简单，是和你的生活没关系。你做完之后不会再用它，所以做完就忘了，和看课死学的结果一样。 我自己挑练手题的标准有三条。它得有一个真实的输入，最好是乱的，比如一份你自己要看的表格、一个每天都要查的页面。它得有一个别人能打开看的输出，哪怕只是一个文件。还有一条最容易被忽略，你会用它…",
+      "votes": 1,
+      "answerSource": "问题回答摘要",
+      "votesCapturedAt": "2026-12-05T07:34:56+00:00",
+      "charCount": 180,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从日常需求立项",
+      "caption": "用真实输入做工具",
+      "tags": [
+        "真实数据",
+        "工具输出",
+        "重复任务"
+      ]
+    },
+    {
+      "id": "1945433335779267267",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1945433335779267267",
+      "author": "",
+      "text": "GitHub值得拥有，毕竟这戏称全球最大的同性交友网站 GitHub打不开，可以用替代品gitee 各大博客平台也可以找找思路",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 59,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从开源仓库找项目",
+      "caption": "换用国内代码托管",
+      "tags": [
+        "Gitee",
+        "GitHub"
+      ]
+    },
+    {
+      "id": "3575779813",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3575779813",
+      "author": "",
+      "text": "学习是从认识到实践的过程。 一些工作上的活儿，想办法用 python 解决，即使没必要也要想办法用python解决，或者思考下python可以解决你工作上的什么问题，不知道具体怎么实现需求，可以尝试思路、步骤拆解。不会的可以问问大语言模型，没事儿就跟大语言模型聊聊 python， 这样在这个过程中你会获得大量的实践经验，慢慢的你会发现你对一些之前不好理解的概念性的东西变的理解了，也就记住了。",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 179,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从日常需求立项",
+      "caption": "拆解手头的工作",
+      "tags": [
+        "工作自动化",
+        "任务拆解",
+        "大语言模型"
+      ]
+    },
+    {
+      "id": "3575558488",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3575558488",
+      "author": "",
+      "text": "先按书本的例子练，熟悉到一定程度了，按照自己的需求练。",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 24,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "跟教材与课程复做",
+      "caption": "从书例过渡到自用",
+      "tags": [
+        "书本例题",
+        "个人需求"
+      ]
+    },
+    {
+      "id": "3574224314",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3574224314",
+      "author": "",
+      "text": "py core dev",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 9,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从开源仓库找项目",
+      "caption": "关注核心开发",
+      "tags": [
+        "Python核心开发"
+      ]
+    },
+    {
+      "id": "2099649611766019347",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/2099649611766019347",
+      "author": "",
+      "text": "写个小项目。比如爬虫什么的",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 12,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从小功能逐级练习",
+      "caption": "写个小爬虫",
+      "tags": [
+        "爬虫脚本"
+      ]
+    },
+    {
+      "id": "2021891195383621370",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/2021891195383621370",
+      "author": "",
+      "text": "如果你对 Python 编程感兴趣，那么这份包含 108 个经典有趣项目的资源简直是宝藏。有了完整的源码和可复制的代码，以及 PDF 版的便捷性，你可以轻松地学习和实践各种不同类型的 Python 项目。 [图片] 这些项目涵盖了多个领域，比如数据分析、Web 开发、游戏开发、机器学习等。通过实际操作这些项目，你可以提升自己的编程技能，深入理解 Python 语言的特性和应用场景。 无论是初学者还是有一定经验的开发者，都能从这些项目中获得收获…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 193,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "跟教材与课程复做",
+      "caption": "照源码复现案例",
+      "tags": [
+        "案例源码",
+        "项目合集"
+      ]
+    },
+    {
+      "id": "1993720079800620350",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1993720079800620350",
+      "author": "",
+      "text": "我去你别一上来就眼高手低搞大项目，可以从身边的小事做起、最靠谱。批量重命名文件、,爬个天气预报、做个简易记账能表，先完成再完美，每做完一个都能涨经验",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 66,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从日常需求立项",
+      "caption": "先做批量重命名",
+      "tags": [
+        "文件重命名",
+        "天气预报",
+        "记账工具"
+      ]
+    },
+    {
+      "id": "1953459195799143630",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1953459195799143630",
+      "author": "",
+      "text": "好好学 多敲码",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 6,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从小功能逐级练习",
+      "caption": "多写代码练手",
+      "tags": [
+        "编码练习"
+      ]
+    },
+    {
+      "id": "1942632832661951248",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1942632832661951248",
+      "author": "",
+      "text": "开源代码平台： GitHub：全球最大的开源代码托管平台，有大量Python项目。你可以按star数排序，筛选出热门且适合新手的项目，如Python精选案例（ https://github.com/mahmoud/awesome - python - applications ），收集了将近400个开源Python应用程序。GitCode：有Python Mini Project（ https://gitcode.com/gh_mirrors/py/python - mini - project ），包含一系列小型Python项目，涵盖基础数据处理、文件操作、网页抓取等实用技能，代码有清晰结构和注释。还有Pyt…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 257,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从开源仓库找项目",
+      "caption": "按星标筛选项目",
+      "tags": [
+        "GitHub",
+        "GitCode",
+        "仓库星标"
+      ]
+    },
+    {
+      "id": "129542546396",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/129542546396",
+      "author": "",
+      "text": "去q群，找接单的找他们要",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 11,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "到社区平台找练习",
+      "caption": "向接单群找题",
+      "tags": [
+        "QQ群",
+        "接单需求"
+      ]
+    },
+    {
+      "id": "127797652926",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/127797652926",
+      "author": "",
+      "text": "python_automation_test",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 20,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从小功能逐级练习",
+      "caption": "练习自动化测试",
+      "tags": [
+        "自动化测试"
+      ]
+    },
+    {
+      "id": "104204012542",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/104204012542",
+      "author": "",
+      "text": "自学Python时做点小项目确实是个好办法，能帮你把学到的知识用起来。 刚开始可以从一些简单的、和生活相关的项目入手，比如写个爬虫抓取天气数据，或者做个简单的记账工具。 这些项目不需要太复杂的逻辑，但能让你熟悉Python的基本语法和常用库。 如果你对数据处理感兴趣，可以试试用Pandas分析一些公开的数据集，比如电影评分、股票数据之类的。 Kaggle上有很多适合新手的数据集，你可以下载下来练手，顺便学学怎么用Matplotlib…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 200,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "用数据课题练建模",
+      "caption": "用评分数据练分析",
+      "tags": [
+        "Pandas",
+        "Kaggle",
+        "电影评分"
+      ]
+    },
+    {
+      "id": "13577561833",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/13577561833",
+      "author": "",
+      "text": "在线编程学习平台：LeetCode：https://leetcode.com/ 。这是一个非常受欢迎的算法和数据结构练习平台，有大量的 Python 练习题，适合巩固基础知识和提升编程能力。牛客网：https://www.nowcoder.com/ 。该平台有企业面试真题以及适合新手的 Python 小项目练习，并且提供在线编程环境1。Codecademy：https://www.codecademy.com/learn/learn-python 。通过互动实践的方式帮助学习者掌握 Python 的基础语法、函数、循环等内容，还提供实时反馈和社区支持。 开源代码托…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 240,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "到社区平台找练习",
+      "caption": "用在线判题练算法",
+      "tags": [
+        "牛客网",
+        "LeetCode",
+        "算法题"
+      ]
+    },
+    {
+      "id": "3594303652",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3594303652",
+      "author": "",
+      "text": "建议找一些介绍Python例子的书籍，跟书实操练习，单存地听理论和看别人操作，容易犯困还记不住，以下是适合的书籍推荐： 1.《Python编程：从入门到实践》：这本书以其清晰的结构和丰富的实例而受到广泛好评。它首先介绍了Python的基础知识，然后通过一系列小项目（如猜数字游戏、网页爬虫等）来巩固所学知识，并引导读者逐步深入。这本书非常适合那些希望通过实践来学习Python的初学者。 2.《Python基础教程（第3版）》：这本书…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 191,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "跟教材与课程复做",
+      "caption": "跟书做猜数字游戏",
+      "tags": [
+        "从入门到实践",
+        "猜数字",
+        "网页爬虫"
+      ]
+    },
+    {
+      "id": "3575236948",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/3575236948",
+      "author": "",
+      "text": "刚开始学Python，找一些简单的小项目练手是个不错的主意。以下是一些适合初学者的项目建议，可以帮助你巩固学到的知识： [图片] 1. **猜数字游戏**：编写一个程序，随机生成一个1到100之间的数字，然后让用户猜这个数字。程序可以提示用户猜大了还是猜小了，直到用户猜对为止。 2. **计算器**：创建一个简单的计算器，能够执行加、减、乘、除等基本运算。可以使用文本输入或图形界面（GUI）。 3. **简单的日记本**：编写一个程序，允许…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 177,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "从小功能逐级练习",
+      "caption": "猜数字时提示大小",
+      "tags": [
+        "随机数",
+        "大小判断",
+        "小游戏"
+      ]
+    },
+    {
+      "id": "1956783125716764148",
+      "questionId": "662621311",
+      "questionTitle": "自学Python,想找点简单的小项目练手,该从哪找?",
+      "url": "https://www.zhihu.com/question/662621311/answer/1956783125716764148",
+      "author": "",
+      "text": "学 Python 若仅停留于语法规则的机械记忆，便如同手握精密仪器却不知如何校准——数据分析是赋予 Python 生命力的‘校准仪’，它通过真实业务场景将离散的语法模块转化为解决复杂问题的系统性思维。学 Python 若仅停留于语法规则的机械记忆，便如同手握精密仪器却不知如何校准—— 数据分析是赋予 Python 生命力的“校准仪”，它通过真实业务场景（如销售趋势预测、用户行为洞察）将离散的语法模块（如循环、函数）转化为解决复…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 187,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "group": "用数据课题练建模",
+      "caption": "用销售趋势练分析",
+      "tags": [
+        "销售预测",
+        "数据分析",
+        "业务场景"
+      ]
+    }
+  ],
+  "fetchedAt": "2026-12-05T09:28:13+00:00",
+  "scan": {
+    "pages": 2,
+    "partial": false,
+    "stopReason": "end",
+    "limit": 100,
+    "apiAnswerCount": 55,
+    "retainedAnswerCount": 53,
+    "excludedAnswerCount": 2,
+    "totalSource": "未提供"
+  },
+  "source": "知乎开放平台 · 随插件保存的回答快照",
+  "sourceKind": "snapshot",
+  "scanCount": 55,
+  "provenance": {
+    "excerpt": "知乎官方问题回答分页与同题回答搜索摘要",
+    "metrics": "赞同数来自匹配的原文链接，以 votesCapturedAt 为准",
+    "capturedAt": "2026-12-05T09:28:13+00:00"
+  },
+  "curation": {
+    "method": "逐条按原始摘录整理",
+    "excludedIds": [
+      "1924878283301946409",
+      "84380014127"
+    ],
+    "exclusionReasons": {
+      "1924878283301946409": "仅表示自己有资料，没有给出项目、来源或方法",
+      "84380014127": "与 3574156785 的全文相同，只有 GitHub 一词，保留先出现的回答"
+    },
+    "previousAiLabeledCount": 16,
+    "previousAnalysisModel": "zhida-fast-1p5"
+  }
+}

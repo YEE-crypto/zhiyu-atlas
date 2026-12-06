@@ -1,0 +1,1967 @@
+{
+  "question": {
+    "id": "29138020",
+    "title": "如何系统地自学 Python?",
+    "url": "https://www.zhihu.com/question/29138020",
+    "total": null
+  },
+  "answers": [
+    {
+      "id": "81972368",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/81972368",
+      "author": "李金ECHO",
+      "text": "【实体书】 Python 3版本的实体书： 《自学Python 编程基础、科学计算及数据分析 第2版》(李金)【摘要 书评 试读】- 京东图书 ，京东/淘宝/当当等各平台均可购买，喜欢实体书的可以看看，内容不完全一致。【Python 3版本】 Python 3版本的笔记已更新完成，链接： Github：中文Python 3笔记 Nbviewer：Notes-Python3 目录： ch00-Python2与3的核心区别 00-01Python2和3的核心区别 ch01-Python介绍 01-01Python简介 01-02IPython解释器 01-…",
+      "votes": 17449,
+      "answerSource": "问题回答摘要",
+      "votesCapturedAt": "2026-12-05T09:28:40+00:00",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "中文笔记",
+        "科学计算"
+      ],
+      "charCount": 226,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "在线读中文笔记"
+    },
+    {
+      "id": "141170242",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/141170242",
+      "author": "",
+      "text": "我是真正零基础开始学Python的，从一开始的一窍不通，到3个月后成功搭建了一个动态网站（没有用任何框架）。相比于计算机大牛，我更加知道一个小白将会遇到什么坑，遇到哪些难点。我把我的学习过程写在下面，并附上在每个阶段的学习资料，希望对零基础的Python学习者有所帮助。 注：本文只做经历分享，不是技术探讨。 ---在知乎上常常看到想要转行IT，或者是想学习编程但不知如何开始的朋友。回答这类问题的人往往只是列出书单资…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "个人自学与转行经历",
+      "tags": [
+        "动态网站",
+        "无框架开发"
+      ],
+      "charCount": 188,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "三个月建动态网站"
+    },
+    {
+      "id": "778840509",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/778840509",
+      "author": "",
+      "text": "0709更：上周旁听了一个大学学长组织的线上Python交流会，里边不乏充斥着各位行业大牛，讲的内容确实精彩，可能对于Python经验5年+的人来说，是受益匪浅，欢迎程度极高，恨不得跳出屏幕来表示赞同，毕竟很多提到的问题，我在工作中也很常见，但是作为资历一般的程序员，有一些理解起来还是有些困难，评论区里同时也还有另外一种声音： 听不懂啊，还可以再细讲一些吗？ 刚毕业，刚开始学Python，可以说说入门的吗？ 走了走了，零…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "入门困惑与学习误区",
+      "tags": [
+        "技术交流会",
+        "入门门槛"
+      ],
+      "charCount": 189,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "技术交流难倒新手"
+    },
+    {
+      "id": "72193349",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/72193349",
+      "author": "",
+      "text": "是否非常想学好 Python，一方面被琐事纠缠，一直没能动手，另一方面，担心学习成本太高，心里默默敲着退堂鼓？幸运的是，Python 是一门初学者友好的编程语言，想要完全掌握它，你不必花上太多的时间和精力。 Python 的设计哲学之一就是 简单易学，体现在两个方面：语法简洁明了：相对 Ruby 和 Perl，它的语法特性不多不少，大多数都很简单直接，不玩儿玄学。切入点很多：Python 可以让你可以做很多事情，科学计算和数据分析、爬…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "入门困惑与学习误区",
+      "tags": [
+        "简洁语法",
+        "应用方向"
+      ],
+      "charCount": 190,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "语法简洁易入门"
+    },
+    {
+      "id": "561710062",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/561710062",
+      "author": "",
+      "text": "最近，GitHub上一个关于Python的工程完工了。 一个名为“暮晨”的贡献者，把一个非常有趣的Python项目，翻译成了中文版。 这个项目是《What the f*ck Python!》，专门介绍 Python 里面那些奇奇怪怪的语言坑。 [图片] 关于项目项目的主体构成部分就是示例，一共分为5个部分，分别是： Strain your brain!/大脑运动! [图片] Appearances are deceptive!/外表是靠不住的! [图片] Watch out for the landmines!/小心地雷! [图片] The Hidden treasures!/隐藏的宝…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "语言陷阱",
+        "中文译本"
+      ],
+      "charCount": 235,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从怪例看语言陷阱"
+    },
+    {
+      "id": "428156754",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/428156754",
+      "author": "",
+      "text": "如果你一直想学Python，但是不知道如何入手，那就别犹豫了。这篇文章就是为你写的。 [图片] 疑问 随着数据科学概念的普及，Python这门并不算新的语言火得一塌糊涂。 因为写了几篇用Python做数据分析的 文章 ，经常有读者和学生在留言区问我，想学习Python，该如何入手？我经常需要根据他们的不同情况，提出对应的建议。这样针对性虽强，但效率不高。这个问题，我还是写出来，让更多的人一同看到吧。 有几位出版社的编辑，给我发私信，鼓…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "起点差异",
+        "数据分析"
+      ],
+      "charCount": 191,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "入门要因人而异"
+    },
+    {
+      "id": "550503434",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/550503434",
+      "author": "",
+      "text": "在别的地方看到大神总结，供参考。 热门资源博客 Mybridge AI 比较了 18000 个关于 Python 的项目，并从中精选出 45 个最具竞争力的项目。我们进行了翻译，在此一并送上。 这份清单中包括了各不相同的 20 个主题，以及一些资深程序员分享使用 Python 的经验，值得收藏。Mybridge AI 的排名结合了内部机器评估的内容质量和各种人为因素，包括阅读次数和阅读时长等。 [图片] 对于 Python 的初学者，我们推荐以下这些课程： REST API：使…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "项目清单",
+        "Mybridge"
+      ],
+      "charCount": 202,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "精选45个项目"
+    },
+    {
+      "id": "43455020",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/43455020",
+      "author": "",
+      "text": "从machine learning或者web或者爬虫入手Python，会比较有成就感，不枯燥 天天print，初学者学个几天就没动力了 我推荐，machine learning in action，一点点线性代数基础即可阅读此书 web学习flask，遇到不懂的语法查文档 爬虫学习scrapy，同上，遇到不懂的语法查文档 真的，用Python写个预测足球比赛结果的小程序或个人博客或抓取微博数据，比天天对着书上无聊的print好多了",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "Flask",
+        "Scrapy",
+        "足球预测"
+      ],
+      "charCount": 198,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "做博客时再查语法"
+    },
+    {
+      "id": "1534662775",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1534662775",
+      "author": "",
+      "text": "计算机专业的博士训练生来回答一下，python用了好几年了，也可以算做从零开始学的，据我的经验来看很多同学在学习完python的基本语法后，都会面临着接下来我该干什么的困境！ 这是一篇非常详细的，覆盖了Python从入门到后期的全套方法论和相关资料，建议收藏后查阅。另外我作为从本科到现在读博一直是计算机专业，其间也接触过很多的其他专业同学，或是想转行，或是想给自己增加一门技能，都咨询过如何学习python这个话题。通过…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "入门困惑与学习误区",
+      "tags": [
+        "语法之后",
+        "进阶路线"
+      ],
+      "charCount": 197,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "学完语法该做什么"
+    },
+    {
+      "id": "154077189",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/154077189",
+      "author": "阿里云云栖号",
+      "text": "有关Python学习，小编在此将《阿里巴巴技术协会-Python与设计模式系列课程》分享给各位同学： 0、Python与设计模式--前言-博客-云栖社区-阿里云 1、Python与设计模式--单例模式-博客-云栖社区-阿里云 2、Python与设计模式--工厂类相关模式-博客-云栖社区-阿里云 3、Python与设计模式--建造者模式-博客-云栖社区-阿里云 4、Python与设计模式--原型模式-博客-云栖社区-阿里云 5、Python与设计模式--代理模式-博客-云栖社区-阿里云 …",
+      "votes": 772,
+      "answerSource": "问题回答摘要",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "单例模式",
+        "工厂模式"
+      ],
+      "charCount": 197,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "votesCapturedAt": "2026-12-05T09:28:40+00:00",
+      "caption": "从单例学设计模式"
+    },
+    {
+      "id": "394327635",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/394327635",
+      "author": "",
+      "text": "我以往学过很多种编程语言，唯独python学了以后迅速进入应用阶段，用起来得心应手。这里除了python本身易学易用外，我寻找到学习路径上的结点，然后发现了我熟练使用python的一个重要结点。 我在2005年开始从《简明Python教程》入门。随后做过一些千行上下的小程序。随后也想大部分人一样开始迷茫python有啥用。迷茫时继续看书，读了《Python2.1宝典》，并记录了21.2万字的笔记。这也是我所有笔记中篇幅最大的。我字数过7万字的…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "个人自学与转行经历",
+      "tags": [
+        "编程笔记",
+        "千行程序"
+      ],
+      "charCount": 203,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "记下二十余万字"
+    },
+    {
+      "id": "80510257",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/80510257",
+      "author": "",
+      "text": "Python很简单的，很容易学。我看这本书，就花了一节课的功夫，40分钟，就学完了。 [图片] 但问题在于，因为不常用，每次用之前，都得再花40分钟。。。",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "入门困惑与学习误区",
+      "tags": [
+        "重复温习",
+        "使用频率"
+      ],
+      "charCount": 61,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "久不用就重学"
+    },
+    {
+      "id": "394020225",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/394020225",
+      "author": "",
+      "text": "1.第一 python入门基础：这些都是基础，基本概念必须清楚！学习Python需要掌握如下基础知识以及相关技能。 1.Python基础知识（变量、语句、数据类型、数值类型、字符串、布尔类型、列表、字典、元组、条件语句、循环语句、函数、装饰器、面向对象、网络socket、爬虫） 2.Python基础库（模块、包、系统模块、三方模块） 3.python文件处理（读、写、执行、） 4.python字符统计 5.python数据排序2.学习方法：万虐终成神！敲代码，解…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "数据结构",
+        "文件处理",
+        "基础库"
+      ],
+      "charCount": 186,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "先弄懂基础概念"
+    },
+    {
+      "id": "811965057",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/811965057",
+      "author": "",
+      "text": "首先，我个人是参加过培训的，我是因为自学的进度非常慢，而且太考验自律了，本人综合对自己的了解才选择的培训。当然我也还是蛮赞同自学的，不过要根据自己的实际需求和情况来决定，毕竟自学的时间要长，在有些问题上解决上也要慢很多，如果时间充裕自律相对较好的还是可以选择自学的，下面是我的整理过的一篇文章，希望能对想要学习的伙伴有一些帮助吧~ 之前有一个回答被好多人看到，就有很多伙伴私信我说要了解学习python的一…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "个人自学与转行经历",
+      "tags": [
+        "自学节奏",
+        "培训取舍"
+      ],
+      "charCount": 189,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "自学太慢转报班"
+    },
+    {
+      "id": "207547531",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/207547531",
+      "author": "",
+      "text": "我不喜欢一上来就推荐一堆参考资料的东西，那只会让初学者更迷茫。 好比一个婴儿，你告诉他学会走路的方法有100种，他只会变的对走路毫无兴趣，他要的只是一种最有效的学会走路的办法，而不是100种。 同样的，下面介绍的是我之前刚开始自己学习python的1种方法，只需要1种就可以了。 第1步，基础入门 很多人喜欢搞一本厚厚的书来看，虽然看完了但是还不会用Python，这是最大的悲哀。 伤心吧？难过吧？ 其实，你只需要，看菜鸟教…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "资料过载",
+        "入门教程"
+      ],
+      "charCount": 188,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "只选一条入门路"
+    },
+    {
+      "id": "199573223",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/199573223",
+      "author": "",
+      "text": "更新：补充了图片（昨天居然没图了orz囧） 想要系统自学，首先当然是要搭建Python体系了。 大部分自学者没有知识体系可言，这是无法避免的困局。知识体系并不是你看几篇文章就能搭建起来的——在你对很多内容一无所知的情况下怎么可能形成完成的体系呢？ 所以初步学习的时间里，最好的办法是什么？ 走前人的路。 按照已经成熟的路线去前进，在接近走完的时候，按照自己的学习深度和技能需求重新整理，然后对知识架构中的缺漏作补…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "成熟路线",
+        "知识查漏"
+      ],
+      "charCount": 185,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "先跟前人学再补缺"
+    },
+    {
+      "id": "1906615587",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1906615587",
+      "author": "",
+      "text": "本文回答Python初学者都会面临的三个问题：什么是Python，为什么要学Python，如何学习Python。 然后送上几道开胃菜，搭配几点讲解，带你浅尝一下Python的味道。这7个实例你一定似曾相识，可以轻松看懂。 恭喜你，可以尽情享受你的Python盛宴。文末还会加点菜，有免费彩蛋分享。 [图片] 1.什么是Python？Python仅仅是其他编程语言的替代品吗？ 不，我们认为Python是一种生态语言 [1]。Python在计算机生态的大背景中诞生和发展，其简洁和…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 210,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "七例初尝编程",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "入门实例",
+        "语言生态"
+      ]
+    },
+    {
+      "id": "297438912",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/297438912",
+      "author": "",
+      "text": "经过大量开发者的宣传，Google 等大企业的大力推广，人工智能的白热化，大数据时代的来临以及 Python 纳入高考的发酵，Python 已经走在了风口浪尖上，大量的开发者涌入 Python 的学习中。 但是，好比现在移动开发者过剩一样，未来也一定会迎来 Python 人才过剩的时候，不过，能经历人才过剩的行业一定是好行业，但我想说的是，过剩的永远只是那些初级水平的从业者，过硬技术的从业者永远都是稀缺的。因此对于学习，还是得踏踏实…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 194,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "技术过硬才稀缺",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "人才供需",
+        "技术深度"
+      ]
+    },
+    {
+      "id": "233264815",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/233264815",
+      "author": "",
+      "text": "原文地址： Python超简洁教程，现在就开始加入数据科学大军 在过去的几年间，使用 Python 这门语言作为数据科学研究工具的人数逐年得到攀升，根据 O'Reilly数据科学从业者薪酬调查报告，54%的受访者都在使用 Python 作为首选语言，这个数据要比2015年的调查结果——51%还要高一点。 没人可以否认 Python 已经逐渐成为了数据科学产业以及智能化时代的先头兵，而且必定会在未来继续保佑这种优势。毫无疑问，无论是逐渐扩大的业界份…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 200,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "过半受访者首选",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "数据科学",
+        "从业者调查"
+      ]
+    },
+    {
+      "id": "849433988",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/849433988",
+      "author": "",
+      "text": "非科班出身的数据分析师，python自学，自觉小有所成，简单介绍一下学习计划吧 python的入门其实只需要掌握几个关键点就行，新手要先学会安装环境、了解数据结构、函数这些东西，再配合实操进行实践，基本就可以入门了。 一、了解环境 二、了解数据结构 三、了解基本函数 四、了解Nuypm计算包———正文警告！！———一、环境Python的编写环境，用Anaconda足矣。Anaconda是专业的数据科学计算环境，已经集成绝大部分…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 185,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "先装环境再练函数",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "Anaconda",
+        "数据结构",
+        "函数"
+      ]
+    },
+    {
+      "id": "632305663",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/632305663",
+      "author": "",
+      "text": "专注Python、AI、大数据 @七步编程 学习是一个循序渐进的过程，是无法直接从一个零基础的新手跳跃到Python大牛的层次，我认为对于大多数编程语言的学习都可以分为如下3个阶段： 入门进阶实战入门 [图片] 对于入门阶段，如果真的是零基础，对于编程语言没有任何了解，对于条件语句、循环语句、字符串、运算法都不了解的，我认为有必要先把这些知识补充一下，对于入门，我推荐使用《菜鸟教程》，这是我入门Python时学习的一个网站，它 从环…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 191,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "入门进阶再实战",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "三阶段学习",
+        "菜鸟教程"
+      ]
+    },
+    {
+      "id": "546369009",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/546369009",
+      "author": "",
+      "text": "说真的要屏蔽知乎上的Python标签了。 天天都是问怎么入门怎么学习怎么写爬虫，然后一堆搞培训的人自嗨。 真要学你就随便捡起一本书看完，遇到不懂的就搜索。 入门教程千篇一律，没啥好不好的。进阶去看文档就成了。",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 93,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "读完一本再查文档",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "教材选择",
+        "官方文档"
+      ]
+    },
+    {
+      "id": "204996389",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/204996389",
+      "author": "",
+      "text": "放干货 更新时间2017年8月7日 要爆炸！！！！！！！！！！！！！不用谢！兄弟们拿去吧。欢迎关注我小密圈哟 [图片] Python 简明教程 Python 基础教程 Python Cookbook python3 自学的话 推荐学习Python开发视频教程 http://www.maiziedu.com/course/13/ 视频教程学起来比较容易 学pythob3吧 小甲鱼的视频挺不错 http://blog.fishc.com/category/python https://github.com/justjavac/free-programming-books-zh_CN 学会找资料，也是一种能力。 这个教程很不错哦 https://github.com/qiwsir/StarterLearningPython/blob/master/index.md 看一些基本的语法（特色…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 319,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "读书配视频入门",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "编程书单",
+        "小甲鱼视频"
+      ]
+    },
+    {
+      "id": "3415113924",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/3415113924",
+      "author": "",
+      "text": "这个问题其实很简单。作为一名有十几年经验的老程序员，我可以负责任地告诉你：在人工智能时代，系统性学会 Python 只是几周的事。以前学编程要啃大部头，现在只需掌握一个核心思想： “如何用 AI 来教自己”。不需要你自己瞎琢磨，我们直接请出 Kimi（或者 ChatGPT/Gemini）这位顶级私教。 第一步：让 AI 帮你拆解目标学习最忌讳盲目。你可以这样问 AI，瞬间获得一份专家级的大纲： Prompt（提示词）： “作为一个精通 Python …",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 189,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "请智能助手拆目标",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "学习目标",
+        "提示词",
+        "Kimi"
+      ]
+    },
+    {
+      "id": "2504080831",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2504080831",
+      "author": "",
+      "text": "作为一个靠Python为生的小小码农，必须要来推荐！对于初学者，我一直说一句话： 零基础学习 Python，视频为主，书籍为辅，多敲代码。我不太清楚题主提这个问题是干啥，如果题主想要以后从事 Python 方面的工作，首先我们得知道大概有哪些工作岗位，这样可以根绝岗位需求做出针对性的学习。 如果以后是想从事 Python 相关的工作，那你大概率会在以下但不仅限于以下岗位中选择： Web 应用开发：服务器端的编程，具有很丰富的 Web …",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 192,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "按岗位规划自学",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "视频学习",
+        "岗位要求",
+        "Web开发"
+      ]
+    },
+    {
+      "id": "1911064050311357484",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1911064050311357484",
+      "author": "江小北",
+      "text": "Python 可不是个温柔乡，这是个又香又毒的东西，用好了是发财利器，用不好是时间黑洞——你以为在学语法，实际是提前体验中年危机。 一、Python 到底是个啥玩意儿，值不值得入坑？很多人一听“数据分析”、“AI”、“爬虫”、“自动化”，脑子嗡一声——卧槽，Python 这不就是搞这些的吗？我也要！ 先冷静，Python 确实牛，但也不是万能。它最大的特点是： 简单、暴力、包多、生态厚得跟墙皮一样厚。简单举个例子，我要搞个 HTTP…",
+      "votes": 293,
+      "answerSource": "问题回答摘要",
+      "charCount": 174,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "votesCapturedAt": "2026-12-05T09:28:40+00:00",
+      "caption": "好用在第三方库",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "第三方库",
+        "HTTP请求"
+      ]
+    },
+    {
+      "id": "2299544873",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2299544873",
+      "author": "",
+      "text": "说到系统地，那么一定不是一篇公众号推文，或者一篇博客就能搞定，需要耐心阅读Python经典书籍（历经时间考验，公认的好书）、或者经典Python学习视频。 为了防止选择困难，这里推荐几个经典资料，在精不在多。 下面的大部分书籍都可以找到在线PDF～～，但是，建议支持纸质书籍。 推荐阅读 pythonic生物人：Python可视化笔记43篇合集（建议收藏） pythonic生物人：从哪些方面着手提高Python？Python社区“老司机们”的这本书讲清…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 199,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "挑少数经典慢读",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "经典教材",
+        "可视化笔记"
+      ]
+    },
+    {
+      "id": "2095364818",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2095364818",
+      "author": "",
+      "text": "作为一个计算机行业的老兵，我曾经的同事都有一个共识， Python可能是最接近自然语言的编程语言了！当年Python之父吉多·范罗苏姆创造这门语言的时候，就是希望能有一门语言既能像 C 语言一样能够全面掌控计算机的资源，又能像 Shell 一样用起来简单，还具备交互性编程能力，轻轻松松编写一些小的工具包——正因为Python的诞生源自于这样的意愿，随着互联网上众多开源贡献者的努力，Python容易学而且功能强大，对于编程初学者、…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 197,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "语法接近自然语言",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "交互编程",
+        "工具包"
+      ]
+    },
+    {
+      "id": "1652743797",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1652743797",
+      "author": "",
+      "text": "很多人搞不清楚自己学Python的方向，不同的目的、侧重点和难易程度都不同， 必须要有针对性、选择性地学！想要学习Python， 首选先问自己：为什么要学习Python？是爬虫？数据分析？还是开发？ 先说说几类学习Python的方向： 1.自动化办公如果你经常跟办公软件打交道，可以用Python自动去操作Excel，用来统计数据非常方便。 2.自动化测试测试是小白进互联网最容易的岗位之一，不需要很强的撸码能力，对于一些知识点也不需要很深的…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 197,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "按用途选方向",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "办公自动化",
+        "自动化测试"
+      ]
+    },
+    {
+      "id": "85018202",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/85018202",
+      "author": "",
+      "text": "https://docs.python.org 除了过一遍好书外，官方文档那是必须系统看看的，否则，如何能系统呢？",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 47,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "系统读官方文档",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "官方文档"
+      ]
+    },
+    {
+      "id": "2029687771208369200",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2029687771208369200",
+      "author": "啦啦啦啦",
+      "text": "很 多人学 Python，最大的坑就是一章章的学习语法，每天刷教程：Python基础 → 函数 → 类 → 爬虫 → 数据分析…视频看了一百个，笔记整理了几十篇，代码也跟着敲了不少。 但真正做项目时，啥也写不出来，这就是典型的最浪费时间的错误学习路线。因为现实中的程序员，根本不是靠背语法工作的。 真的不要再学完Python再做项目了，我教你一个最最最高效的野路子！那就是把10个商业项目跑通、改烂、再重写。 也是靠这个方法，我…",
+      "votes": 1050,
+      "answerSource": "问题回答摘要",
+      "charCount": 179,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "votesCapturedAt": "2026-12-05T09:28:40+00:00",
+      "caption": "跑通项目再重写",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "商业项目",
+        "项目重写"
+      ]
+    },
+    {
+      "id": "501550712",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/501550712",
+      "author": "",
+      "text": "真心不建议去“系统地”学习Python。我坚信的一个观念是：语言只是一个工具，一昧地去学习效率其实很低，边用边学反而会掌握地更牢固。大部分中国人的英语是系统学习过的，但是汉语却并不是，而是自然习得的。有多少人的英语是比汉语还要好的？ 此外，所谓的系统学习其实很难调动一个人的积极性。高票回答的内容固然是好，抵得上一个网站了，可是你真的看完了吗？给你推荐了这么多书，你都去下载了吧？看完了几本？就算看完了，…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 181,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "把语言用起来",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "边用边学",
+        "学习动力"
+      ]
+    },
+    {
+      "id": "93202339",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/93202339",
+      "author": "",
+      "text": "哎，为啥一刷知乎，首页就出现这样的话题，导致我又点进来回答了，所以再写写，嘿嘿… 入门啊，一定要看书籍，书籍系统，《Python入门经典》这本书对于初学者来说还是可以的，可以先看看，毕竟比较简单直白，无论怎么说说要自己看了才知道好不好，是吧?!这里有个配套的在线实验学习课程，可以配合书籍来学习，有在线开发环境，还蛮适合初学者的： Python - 《Python入门经典》配套实验 其次是可以看看一些不错的博客的，比如廖…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 181,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "书本配在线实验",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "在线实验",
+        "Python入门经典"
+      ]
+    },
+    {
+      "id": "498554145",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/498554145",
+      "author": "",
+      "text": "在问这个问题前，题主应该先明白自己为什么要学Python。一般不外乎这两个原因： 单纯的想在工作闲余时间学习一些其他知识，比如一门编程语言，那么Python对你来说的确是不错的选择。近年来爬虫、大数据、人工智能、机器学习等技术大火，而这些技术首选语言就是Python，同时Python的学习成本低、开发效率高、功能强大、社区活跃、库极其丰富。所以有非常多的人希望转向这个方向发展，或希望以这个方向进入IT业。 如果是从单纯学习…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 193,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "兴趣还是转行",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "业余兴趣",
+        "转行"
+      ]
+    },
+    {
+      "id": "2920450088",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2920450088",
+      "author": "",
+      "text": "身边很多朋友想“系统地自学”Python，但可惜的是经常半途而废。原因很简单，目标不明确，看不到成果。 Python可以完成很多任务，这个回答着重用Python完成“数据科学、机器学习”。带着这个明确的目标学习Python，大家就不会感觉枯燥，而且学习的过程也有成就感。 学习先后顺序为： 编程，可视化，数学，数据，机器学习算法。 为了帮助大家学习，给大家推荐一套鄙人的“鸢尾花书”图册。《编程不难》专门针对编程零基础读者： …",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 180,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "先编程再学算法",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "机器学习",
+        "可视化",
+        "鸢尾花书"
+      ]
+    },
+    {
+      "id": "1749442803",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1749442803",
+      "author": "",
+      "text": "学Python首先要摆正心态，没有所谓的速成方法，如果有的话就是“死磕”。我那会自学Python的根本没那么多资料、笔记，更别说什么视频，连书籍都少得可怜。那会我是怎么学呢？只能啃书，每天至少花3个小时看书敲示例代码，做demo项目，我记得那会去面试的时候面试官问我做过什么项目，我就把自己做的一个聚合网站演示给他看，完整的讲解了项目的实现过程以及遇到的问题，最后也顺利的找到了我的第一份Python工作。 1、学习功利心…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 192,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "带聚合网站面试",
+      "group": "个人自学与转行经历",
+      "tags": [
+        "聚合网站",
+        "求职面试"
+      ]
+    },
+    {
+      "id": "109808849662",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/109808849662",
+      "author": "",
+      "text": "那就打好Python的基础，先入门，从最简单的Python编程开始。入门完成后再选择一个小的项目去做，然后再来看如何进阶学习！ Python入门： 入门python？ Python深度学习入门： [文章: 吐血整理，Python深度学习入门] 然后Python方向： 学习python能干什么？ 如果还有精力，可以学习学习组件库： Python有那些好用的组件库? 希望对你有帮助！",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 163,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "基础后做小项目",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "项目练习",
+        "组件库"
+      ]
+    },
+    {
+      "id": "44055951",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/44055951",
+      "author": "",
+      "text": "我想补充一本书：Python源码剖析，因为很多人都没有提到",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 27,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "补读源码剖析",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "Python源码剖析"
+      ]
+    },
+    {
+      "id": "832678225",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/832678225",
+      "author": "",
+      "text": "今天Python技术的应用领域主要有 Web前后端 自动化运维 爬虫技术 数据分析与人工智能 首先，利用 明确目标其实很多人在学习Python之前很少想这个，因为很多人说：现在Python很火呀，所以我么需要学。这个其实跟你自己没有什么关系，例如：你曾经想做一个网站不会开发，现在可以做了，现在Python很火并且你也要学来找工作，未来Python很火，我具备了Python的技能会不错。 在一生中，我们或多或少总会卡到目标上。在一些我们擅长的…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 201,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从想建的网站出发",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "网站开发",
+        "学习目标"
+      ]
+    },
+    {
+      "id": "717702122",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/717702122",
+      "author": "",
+      "text": "Python是当前全球的主流编程语言之一，基于其简洁的语法结构，可以让开发者用更少的代码完成很多复杂的效果开发。诞生近30年来，很多我们耳熟能详的产品都是基于Python开发出来的，国内的豆瓣、知乎和果壳网都是基于Python开发的，而Youtube、Dropbox和Reddit也是诞生于Python的框架之下。 越来越多的人编程新人会选择Python作为他们学习的第一种编程语言加以学习。那么在学习Python的时候，有哪些适合不同阶段不同需求的开发者…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 216,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "豆瓣用的开发语言",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "网站开发",
+        "简洁语法"
+      ]
+    },
+    {
+      "id": "2595829213",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2595829213",
+      "author": "",
+      "text": "让小班来帮你解锁正确的 Python 自学方法～从安装环境到 Python 应用，轻松上手，快速应用！ 一. 准备 Python 开发环境要进行 Python 开发，首先要安装 Python 解释器， Python 解释器负责执行 Python 代码。可到 Python 官网下载对应系统的 Python 版本，按照提示进行安装（默认「下一步」即可）。 安装完成后，为了方便开发，可以安装一些 IDE，比如 PyCharm。快速上手 Python 语言 - 安装 Python 环境 Python 教程基础语法到项…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 207,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "先装解释器",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "解释器",
+        "PyCharm"
+      ]
+    },
+    {
+      "id": "1967167172263523118",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1967167172263523118",
+      "author": "塞大花",
+      "text": "其实我一直觉得，学习编程最有效的方式，就四个字： 边做边学。很多人学 Python 一开始就陷入了一个误区——先把语法啃完、学到“够用”再开始写代码。结果学了一大堆语法，却一行实用代码都写不出来。其实编程的目的从来不是“背知识点”，而是 解决问题。你只有在“学一点、用一点、查一点、改一点”的循环里，才能真正掌握它。编程学习大概都会经历一个心路历程： 看山是山 → 看山不是山 → 看山还是山。刚开始的时候信心满…",
+      "votes": 102,
+      "answerSource": "问题回答摘要",
+      "charCount": 170,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "votesCapturedAt": "2026-12-05T09:28:40+00:00",
+      "caption": "边做边学",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "问题驱动",
+        "代码修改"
+      ]
+    },
+    {
+      "id": "860167819",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/860167819",
+      "author": "",
+      "text": "发一个python的学习大纲，楼主可以参考一下 第一阶段主要掌握Python核心编程内容，主要是python语言基础内容，为以后的深入学习打下基础。 第二个阶段是Python自动化运维或者是Python自动化测试，解决网站高并发访问、 高负载，挑战大型网站系统架构设计。 第三个阶段根据产品原型图开发网站的前端界面，根据业务流程图开发网站后台业务等。 第四个阶段掌握爬虫的工作原理和设计思想以及反爬虫的一些必备技能，可以做网络爬虫以…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 200,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "运维到网站爬虫",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "自动化运维",
+        "网站开发",
+        "网络爬虫"
+      ]
+    },
+    {
+      "id": "569176829",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/569176829",
+      "author": "",
+      "text": "干货来袭，学习Python看这一篇就对了！黑马程序员Python学习路线图： [图片] Python职业生涯规划 [图片] Python 各阶段获得技能说明 [图片] 第一阶段：Python基础编程 [图片] 配套学习视频： Python入门教程完整版（懂中文就能学会） 第二阶段： [图片] Html5+Css3由浅入深教程 2018版Html5+Css3由浅入深教程 配套资料： https://pan.baidu.com/s/1gYjtNanLQ_0cBsILzKvYQQ 密码：wivt第三阶段： [图片] Python进阶之Django框架完整视频： Django视频教程_Django入门视频教程|黑马…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 251,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "基础前端再学框架",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "HTML5",
+        "Django",
+        "配套视频"
+      ]
+    },
+    {
+      "id": "2717501645",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2717501645",
+      "author": "",
+      "text": "比想象中简单，因为不需要精通方方面面，关键在于 找到最想用Python来做的事如本题加入的知乎圆桌——数据分析，就是Python的一个重要应用场景： Python在数据分析中，比R有更丰富的Modules，各种机器学习模型基本随手调用；但难点在于各算法函数只能用特定格式的Dataframe作为输入；不经处理的数据底表，运行起来肯定报错 因此，问题的核心在于 1）找到适配的算法函数、2）搞懂这个函数在Python上怎么运行、3）将自己的数据转化…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 202,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "按算法整理数据",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "DataFrame",
+        "算法输入"
+      ]
+    },
+    {
+      "id": "2528307634",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2528307634",
+      "author": "",
+      "text": "首先在自学Python之前先要问自己学习Python的目的是什么？常见学习Python目的人群有以下四种： 工作需要，自动化（高效化）办公。科研需要，利用Python进行数据分析、建模、深度学习的等等。增加自己的一项能力，方便日后跳槽能有一个加分项。大学生工作目标就是Python全栈。针对不同的人群我们需要有不同的学习路线规划，下面就是我给不同目标人群自学Python的一些建议： 第一部分是Python基础内容，这个部分是所有自学Python的…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 206,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "办公科研各有学法",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "办公自动化",
+        "科研建模",
+        "全栈开发"
+      ]
+    },
+    {
+      "id": "496980199",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/496980199",
+      "author": "",
+      "text": "[图片] 这个话题我太有发言权了。因为我就是没有学过任何编程语言，零基础学习的python。我个人觉得零基础的情况下先看视频效果会更好，因为你是零基础，你可能连怎么使用编辑器，敲完代码怎么运行，排查错误这些你都不会。看书会看的很艰难，看视频就不一样了，有个老师教你概念，教你怎么用工具，教你怎么写代码和排查错误。入门之后你再去看经典书籍，这样就更能体会到书籍里的奥秘了。 1.入门小白阶段学习python的视频我推荐这个视…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 191,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "先看操作再读书",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "视频演示",
+        "编辑器",
+        "错误排查"
+      ]
+    },
+    {
+      "id": "3294840276",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/3294840276",
+      "author": "",
+      "text": "一、An Object-Oriented Python Cookbook in Quantum Information Theory and Quantum Computing量子信息论和量子计算中面向对象的Python食谱 下载链接： An Object-Oriented Python Cookbook in Quantum Information Theory and Quantum Computing.pdf 访问密码：5422 [图片] 二、Artificial Intelligence with Python Cookbook人工智能与Python食谱 下载链接： Artificial Intelligence with Python Cookbook.pdf 访问密码：5422 [图片] 三、Bi…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 306,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "量子计算编程食谱",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "量子计算",
+        "人工智能",
+        "示例集"
+      ]
+    },
+    {
+      "id": "1214738360",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1214738360",
+      "author": "人民邮电出版社",
+      "text": "自学编程语言，选择从Python入手，题主英明！ [图片] Python语法简洁优雅，有着丰富的第三方库，在自动办公、机器学习、网络爬虫等很多领域都有广泛应用，对于零基础入门非常友好。 不过，如何才能系统地自学呢？ 在碎片化时代，知识产品五花八门，但论系统性，没有哪种能超越一本好书。通过对技术书逐句逐段地阅读，可以留出足够的时间思考，将理论知识内化于心，从而养成属于自己的专业技能树。 人邮君以书为线索，献上锦囊妙计—— …",
+      "votes": 109,
+      "answerSource": "问题回答摘要",
+      "votesCapturedAt": "2026-12-05T09:28:40+00:00",
+      "charCount": 182,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "逐段精读技术书",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "技术书精读",
+        "系统学习"
+      ]
+    },
+    {
+      "id": "83621239",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/83621239",
+      "author": "",
+      "text": "强烈推荐廖雪峰的python教程，作为一个pythoner n年了，还时不时去看看，他写的教程我认为是所有python教程里最浅显易懂的。 附链接： http://www.liaoxuefeng.com/wiki/001374738125095c955c1e6d8bb493182103fac9270762a000/",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 142,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "重读廖雪峰教程",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "廖雪峰教程"
+      ]
+    },
+    {
+      "id": "3064531840",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/3064531840",
+      "author": "",
+      "text": "上面好多卖课哥。 最好的python教程只有一个地方，那就是python官网，基本所有页面都有简体中文 3.11.4 Documentation Python 教程 如果非要再加一个地方 那就是fluent python，已经出了第二版。 如果非要非要再再加一个地方 就是去用python做一些事情，并阅读相关python生态的源码。 例如你学AI，就是PyTorch。",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 163,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "读中文文档看源码",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "中文官方文档",
+        "Fluent Python",
+        "PyTorch源码"
+      ]
+    },
+    {
+      "id": "941611038",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/941611038",
+      "author": "",
+      "text": "Python容易学，但并不适合入门所以如果你已经有了编程的基础，那么技多不压身，再来学学Python；如果你只想体会一下做程序猿的感觉，也完全可以一试，做一个自己的小项目，什么语法不理解也没关系，拿来就用。 （看下去！文末有！干！货！让你轻轻松松学python）说起编程语言，似乎在程序猿之间存在着这样一条鄙视链：写汇编语言的鄙视写C语言的，写C语言的都鄙视写C++的，写C++的鄙视Java和C#的，写Java和C#的则相互鄙视，然而…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 190,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "适合有基础再学",
+      "group": "入门困惑与学习误区",
+      "tags": [
+        "编程基础",
+        "首门语言",
+        "项目体验"
+      ]
+    },
+    {
+      "id": "131765596",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/131765596",
+      "author": "",
+      "text": "很多答主在回答这个问题的时候，都忽略了一点：题主的 “学习”的终极目的是什么？程序语言说到底也是一种语言，比如你问：如何系统的学习法语？ 你可能是想去法国留学生活； 你也可能是想成为以法语谋生，当翻译； 你还可以想进法国的语言委员会，为某个新词是不是进法语体系进行投票。 Python也一样。其实大部分人问这个问题，就是想学python 基本语法，内置库函数的基本用法和与自己专业相关的某一个或者几个方面包的API用法…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 187,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "围绕专业选库",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "内置库",
+        "专业应用",
+        "包接口"
+      ]
+    },
+    {
+      "id": "3137861970",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/3137861970",
+      "author": "",
+      "text": "和很多事情一样，其实没有唯一正确答案。毕竟每个人的大脑工作方式不同，每个人的学习方式也不同。有些人说先把语法学透了要不始终跨不过门槛，有些人说语法太多容易让人放弃，就得在项目中学。都对， 路径千万条，适合最重要。Python学习的资源非常多，很多过来人十分好心地把曾经对自己学习帮助很大的资源无私奉献，但因为这些好的资源是过来人在学习的不同时期，针对各种各样细节的问题的答疑解惑贴，初学者在搜索学习资源时…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 187,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "先语法还是先项目",
+      "group": "入门困惑与学习误区",
+      "tags": [
+        "学习方式",
+        "项目入门"
+      ]
+    },
+    {
+      "id": "2119590709",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2119590709",
+      "author": "",
+      "text": "想要系统深入地学好Python，唯一的路径是 练习、输出、做项目，别无他法。当然很多人想要系统学习，但发现根本学不下去，这时候就得先解决如何学下去的问题。 可以先看我之前写的Python学不下去的原因，以及如何学下去。 为什么自学Python看不进去？ 以及学习python需要用到的教程资源，可以自己筛选下 [文章: 最全数据分析资料汇总（含python、爬虫、数据库、大数据、tableau、统计学等）] 比如说： Python基础Python简明教程（Python3） Python3.7.4官方中…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 216,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "用练习产出项目",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "练习输出",
+        "项目实践"
+      ]
+    },
+    {
+      "id": "1287988273",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1287988273",
+      "author": "",
+      "text": "阿里巴巴推荐的Python400集学习教程 新基础Python教材，最强笔记，让你对学习更加有信心，面向广大编程零基础的Python入门教程，内容覆盖Python的基础知识和初步应用。为了能使广大学员既能掌握Python语言的基础知识，又能够将Python语言用于某个特定领域，本视频将全面介绍和Python相关内容。 在学习完Python400集视频之后可以很好地掌握Python语言，同时可以使用Python语言进行开发 让初学者可以快速深刻的理解这些知识点。同…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 220,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "四百集入门课",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "零基础视频",
+        "基础应用"
+      ]
+    },
+    {
+      "id": "2979901524",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2979901524",
+      "author": "",
+      "text": "经验写了很多篇，每次都有不同的感想，越总结越清晰。发现 Python 的秘密全都在文档里，工作或者复习的一把好手，入门了就研究 Python 文档的这些内容，简直不要太详细了 Tutorial：教程，介绍 Python 的基础知识和语法。 Library Reference：标准库参考手册，描述 Python 标准库中的各种模块和函数。 Language Reference：语言参考手册，描述 Python 语言的各种特性和语法规则。 Python Setup and Usage：Python 安装和使用指南…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 221,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "分册查阅文档",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "标准库手册",
+        "语言参考",
+        "安装指南"
+      ]
+    },
+    {
+      "id": "2403265792",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2403265792",
+      "author": "",
+      "text": "经典之所以称为经典，肯定是有原因的，《Python 编程入门经典》这本书值得看，还有几本书我补充在了下面，可以参考看看。 零基础想学Python语言 话不多说，直接进入主题见干货：先上几张Python大佬传给我的自学Python学习线路图 1，Python入门、环境搭建、变量、数据类型 [图片] 2，Python运算符、条件结构、循环结构 [图片] 3，Python函数 [图片] 像这样的学习线路已经把Python大致要学的知识点都写清楚了，你只要找到对于的资源去学习就可以了，这样…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 208,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "按路线图找资源",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "环境搭建",
+        "流程控制",
+        "函数"
+      ]
+    },
+    {
+      "id": "235046650",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/235046650",
+      "author": "",
+      "text": "很多初学Python的同学都面临着很多的疑问，在之前的文章中我大致的很多问题我已经进行了讲解，无论你是编程零基础、数学，英语不错、还是说没有一个好的学习路线和学习规划等等，我都给大家进行了一个讲解 [图片] 今天呢给大家讲以下问题：很多人都在问Python学习步骤应该如何安排？多长时间可以达到精通呢？ Python学习步骤应该怎样安排： 首先，学习Python编程技术，自学或者参加培训学习都适用，每个人都有自己的学习方式和方法。 …",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 196,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "自学多久能精通",
+      "group": "入门困惑与学习误区",
+      "tags": [
+        "学习步骤",
+        "学习周期"
+      ]
+    },
+    {
+      "id": "3142106167",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/3142106167",
+      "author": "",
+      "text": "前两周清华大学出版社那边专门联系我说能不能让我推荐一下他们的Python书： [图片] 还寄了样品书给我，我看了一下这本书，两个中科院博士写的，内容非常详细，从入门到高级操作以及各种实战案例，全书400多页涵盖了从Python基础到高级的各种技术点，有朋友感兴趣可以试着看，还有视频教程配套。 《细说Python编程：从入门到科学计算》这是一本面向初学者的Python编程入门书，由中科院两位博士执笔，非常详细地涵盖了Python编程的核心知…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 202,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从入门到科学计算",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "科学计算",
+        "实战案例",
+        "配套视频"
+      ]
+    },
+    {
+      "id": "1190398021",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1190398021",
+      "author": "",
+      "text": "估计全乎没有比这个更系统的了，从python基础知识到最后的项目开发，每个阶段都有配套的学习视频及相关学习资料，全是干货，拒绝做伸手党，建议收藏后系统的学习。本学习路线共分为9个部分（如图-1）： Python语言基础的学习，掌握python的核心语法；玩转Linux操作系统，掌握如何使⽤云服务器和Linux操作系统；数据库入门到实战，掌握传统的关系型数据库以及新兴的⾮关系型数据库产品的使⽤⽅法；轻松搞定web前端，掌握前端开发…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 194,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "九段路线学开发",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "Linux",
+        "数据库",
+        "Web前端"
+      ]
+    },
+    {
+      "id": "338131418",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/338131418",
+      "author": "",
+      "text": "题目中提到两个关键概念“ 零基础”与“系统自学”。 首先，明确第一个关键概念——“零基础”的概念限定。 1，已经有其他编程语言基础，只是没有接触python。这种情况是python零基础，不是编程零基础，对于这种类型的学习者来说，学习python只不过是学习了另外一种编程语言，学习时通过类比其他语言的概念，学习难度并不是很大。 2，非CS专业，编程零基础 这种类型的学习者，我个人认为是真正的零基础，我是属于这种类型。对真…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 182,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "辨别两种零基础",
+      "group": "入门困惑与学习误区",
+      "tags": [
+        "编程零基础",
+        "语言迁移"
+      ]
+    },
+    {
+      "id": "44683289",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/44683289",
+      "author": "",
+      "text": "想起孟岩多年前的一个文章，对于学习新语言，算是个通解。 快速掌握一个语言最常用的50% python的书太多了，如果不到实现那一层，我个人认为有基础教程入门语法，有在线文档都大致翻过一遍就很足够了。如果要深入到实现，那么 @蓝色 说的源码剖析那个书不错。 了解了基本语法以后，我认为最好的slide是这个，小而全，甜的糖都介绍了。 Mike Pirnat: A Few of My Favorite (Python) Things 剩下就是囤库，了解自己工作会用到的库，…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 200,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "先学最常用的一半",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "常用语法",
+        "源码实现"
+      ]
+    },
+    {
+      "id": "419985740",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/419985740",
+      "author": "",
+      "text": "我整理了一份非常适合在零基础情况下，自学python的一些知识点和一些可以实战的项目，并且整理了一份思维导图，在这里列一下python知识体系，希望对你有用： [图片] python基础： 安装python 交互式解释器 数和表达式 常量 变量 字符串 控制流 if语句 while语句 for循环 break语句 continue语句 函数 函数形参 局部变量 默认参数值 关键参数 return语句 DocStrings 模块 sys …",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 188,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "导图梳理知识点",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "思维导图",
+        "函数参数",
+        "控制流"
+      ]
+    },
+    {
+      "id": "547287892",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/547287892",
+      "author": "",
+      "text": "Python是种高级动态编程语言，1991年，由Guido van Rossum创建发行。应用范围从Web开发到数据科学再到DevOps。 它注重简洁、易读性高、可拓展性强， 尤其在数据科学领域，可以很好的支撑商业分析（探索性分析、数据可视化）、机器学习（数据清洗、算法建模）、深度学习（神经框架搭建）等场景。因此大部分的数据工作者愿意选用Python开展工作，数据分析新手也会考虑通过Python入门数据分析。 和鲸社区heywhale.com 目前聚集了数万…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 203,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "用数据做商业分析",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "商业分析",
+        "数据清洗",
+        "神经网络"
+      ]
+    },
+    {
+      "id": "47211580",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/47211580",
+      "author": "",
+      "text": "学以致用 2016-08-19 更新 模拟登陆知乎个人账号，并获取自己关注的问题id，然后抓取所有答案内容 推送到kindle 代码 Link: http://www.30daydo.com/article/7 [图片] 比如， 你想收藏知乎所有的文章或者你喜欢的文章，可以写一个爬虫抓取你喜欢的答案，然后保存下来，或者发送到kindle 电子书，通过邮件的方式。 我就实现过这一功能。 github： GitHub - Rockyzsu/zhihuToKindle 网络上很多你需要重复去做的，都可以写python脚本去做。 [图片] 获取色影无…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 227,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "推送回答到阅读器",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "Kindle",
+        "邮件推送",
+        "自动化脚本"
+      ]
+    },
+    {
+      "id": "222550089",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/222550089",
+      "author": "",
+      "text": "简单来说， 学习python是非常有用的，下面分享一些学习python的一些书籍。没有用你顺着网线来打我。 首先介绍一些python入门类书籍 1， Python 入门指南 2， 《从零开始学 Python》(第二版) python进阶类 Python 进阶 - 北半球 参考类 Python 语言参考手册 系统学习 Python 之旅 python学习附带 Python 爬虫学习系列教程 我觉得需要去学习python入门，上面的内容足够，进阶也能基本完成。 真正的学习是自己掌握融会贯通，而…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 208,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "按层次选参考书",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "入门书",
+        "语言参考",
+        "爬虫教程"
+      ]
+    },
+    {
+      "id": "72270176",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/72270176",
+      "author": "",
+      "text": "熟练掌握 REPL和IDLE让你随时可以试验语言功能，对初学者来说尤其重要，它们给学习者一个可以下手 — 更重要的，探索的地方。这是装好python就有的工具。 [图片] [图片] [图片] 熟悉了REPL以后，找一本可以帮你练习的书： Fluent Python ：个人觉得组织得最精粹的书 Python Playground ：涵盖python应用最广，可能是最有趣的书 Introducing Python: Modern Computing in Simple Packages",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 205,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "随手试一段代码",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "REPL",
+        "IDLE",
+        "交互实验"
+      ]
+    },
+    {
+      "id": "1600488649",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1600488649",
+      "author": "",
+      "text": "python作为一门精炼的语言,还是很容易学清楚的. python的学习,可以分为三大步骤语言本身的学习基础库的学习和使用第三方应用,框架的使用到达第三步,你就能找工作了 python语言本身,大体分为四个部分过程编程面对对象函数式高级语法如果说系统的学习,就是1,2,3,4,一般入门1就够了,深入一些学习1,2,3,高级语法现象遇到再看就行. 过程编程,无非就是python代码缩进 变量 选择和循环结构 函数声明和使用 面对对象部分包括对象的构造,…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 202,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "语言到库再到框架",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "过程编程",
+        "基础库",
+        "第三方框架"
+      ]
+    },
+    {
+      "id": "501304629",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/501304629",
+      "author": "",
+      "text": "给您推荐一个免费Python课程，希望能对你学习Python有帮助。 课程文档主要分八个部分来讲解：Python安装、简单shell命令、数字和运算符、变量、决策、函数、类与对象、文件目录，每一章节后面还有习题可以练习。戳下方Python学习文档可下载。 附赠推荐一个在线学习的网站： http://www.runoob.com/python/python-tutorial.html Python学习文档 [图片] [图片] [图片] 另外推荐Python入门文档书籍：（1）强烈推荐！在线学习： http://www.runoob.com/pyth…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 227,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "八章文档配习题",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "章节习题",
+        "类与对象",
+        "文件目录"
+      ]
+    },
+    {
+      "id": "849821216",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/849821216",
+      "author": "",
+      "text": "IT 行业相对于一般传统行业，发展更新速度更快，一旦停止了学习，很快就会被行业所淘汰，但是，我们要清楚：淘汰的永远只是那些初级水平的从业者，过硬技术的从业者永远都是稀缺的。因此对于学习，我们还是要踏踏实实的。 自学 Python ，也是一样，不要一开始因为头脑发热就不停地收藏各种资料网站，购买各种书籍，下载了大量的教学视频，过了几天，学习的热情开始褪去，再过几个星期，终于完成了学习课程 —— 《从入门到放弃》…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 178,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "囤资源容易弃学",
+      "group": "入门困惑与学习误区",
+      "tags": [
+        "资料囤积",
+        "学习动力"
+      ]
+    },
+    {
+      "id": "1183299232",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1183299232",
+      "author": "",
+      "text": "现在网上有很多 Python 学习资料，下面分享一些免费的，从 Python 入门进阶到项目都可以进行学习。 环境搭建 Python 环境搭建（Windows+Mac+Linux） Python 工具 PyCharm 下载安装 PyCharm 使用详解 Python 入门资料 官方文档 骆昊 Python100 天 廖雪峰 Python 教程 Python 经典 100 问 Python 入门必备知识 100 个 Python 小例子 如何系统的学会 Python Python 经典实用练手项目 Python 爬虫资料 Python 爬虫（一）：爬虫伪装 P…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 231,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "三系统装开发环境",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "跨平台安装",
+        "PyCharm",
+        "练手例子"
+      ]
+    },
+    {
+      "id": "1701704269",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1701704269",
+      "author": "",
+      "text": "官网不是有教程么，高票答案都是些什么几把玩意，知乎果然是营销号的恰饭平台了。 The Python Tutorial",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 52,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "直接读官网教程",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "官方教程"
+      ]
+    },
+    {
+      "id": "3329707510",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/3329707510",
+      "author": "",
+      "text": "本周项目精选: 主要包含 Python学习、数据库管理、AI数据库、聊天机器人等热点项目OpenGithub社区：https://open.itc.cn/ Github : https://github.com/OpenGithubs 目录:Python资源集合库:awesome-python 190.8k⭐Python 100 天从新手到大师 :Python-100-Days 144.4k⭐项目驱动的编程学习:project-based-learning 137.9k⭐屏幕截图转代码生成:screenshot-to-code 30.7k⭐数据库管理工具:pocketbase 28.3k⭐Android 自由轻量级流媒体:NewPip…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 265,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从开源榜单选项目",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "awesome-python",
+        "Python-100-Days",
+        "项目驱动"
+      ]
+    },
+    {
+      "id": "551064862",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/551064862",
+      "author": "",
+      "text": "柳惜春，有人认为幸福是金钱，是掌声和红地毯，是在冰岛的初冬吻一个女孩，是娶妻生子；也许真是这样，柳惜春，但你知道我怎么想的么？我觉的幸福是一点一点地变好。 暗杀一个人，柳惜春，你需要先掌握这个人的习惯、脾性、喜好乃至更多细枝末节，然后再熟练使用你的武器，剩下的交给命运就好了。欢迎踏上“暗杀Python之路”，柳惜春，从石子到匕首，再到枪炮，全给你准备好了： 入门知识Linux入门知识 2. 学习使用Vim编辑器 3. 快…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 181,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "先熟悉系统编辑器",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "Linux",
+        "Vim"
+      ]
+    },
+    {
+      "id": "3229263579",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/3229263579",
+      "author": "",
+      "text": "去极客时间看看课程吧，跟着学",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 13,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "跟学极客时间",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "极客时间"
+      ]
+    },
+    {
+      "id": "2925762322",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2925762322",
+      "author": "",
+      "text": "要想自学 Python，可以分成一下几个阶段： 第一阶段，学习 Python 的基础语法和概念建议使用一些在线资源或书籍来学习 Python 的基础知识，例如变量、数据类型、条件语句、循环语句、函数等等。 第二阶段，实践编写简单的程序编写一些小程序来巩固所学的知识，例如编写一个计算器、猜数字游戏等等。 第三阶段，学习 Python 的高级功能一旦你掌握了 Python 的基础语法和概念，你可以开始学习一些高级功能，例如列表、字典、元组、…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 189,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "写计算器猜数字",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "计算器",
+        "猜数字游戏"
+      ]
+    },
+    {
+      "id": "60975803524",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/60975803524",
+      "author": "",
+      "text": "老规矩，先放一个认真学习的图。 [图片] 一、学习Python的基本建议我建议将学习 Python 的过程可以分为入门、进阶和实战三个阶段。以下学习路线从零基础开始，逐步深入，同时结合心理学上的学习方法（如间隔复习、分块学习）和具体的实操项目，帮助你更高效地掌握 Python 编程。 安排的心理学依据在后面有介绍。 阶段 1：Python 入门（2-4 周） 1.1 学习目标掌握 Python 的基础语法和概念。理解变量、数据类型、控制语句、函数等核心内…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 190,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "分块学习间隔复习",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "分块学习",
+        "间隔复习"
+      ]
+    },
+    {
+      "id": "2559356616",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2559356616",
+      "author": "",
+      "text": "我先这样问，要学Python干嘛？如果存粹是为了好玩，或者是不带功利性地学，那么不建议学，毕竟学了以后，三个月，顶多半年，不用就会忘记。 如果是为了某种功利性地学，比如学好找工作，或者用来量化股票，或做办公自动化，那么一定得针对这个方向去学。 本人平时主要是做Java，但在公司遇到需要用python做 量化分析 的事情，所以就在零基础的前提下入门，学习效果是1个月能干活，3个月能解决项目里的问题，半年能把python学到了…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 190,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从量化需求入门",
+      "group": "个人自学与转行经历",
+      "tags": [
+        "量化分析",
+        "Java转Python"
+      ]
+    },
+    {
+      "id": "4586531380",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/4586531380",
+      "author": "",
+      "text": "Python是一门在前沿领域被高频使用的语言，在软件开发、算法开发和部署等领域，大放异彩，成为了主流开发语言。Python是一门面向对象的开发语言，同时拥有非常丰富的第三方库，利用如Numpy、Pandas和Matpoltlib等库可以非常快速的完成算法验证和开发，再比如利用Pytorch可以快速的搭建神经网络或者利用已有的神经网络完成推理。 [图片] 本次课程由浅入深，总体框架如下： 第一部分从Python的数据类型开始，然后学习函数、面向对象、设计…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 208,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "用库验证算法",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "NumPy",
+        "pandas",
+        "PyTorch"
+      ]
+    },
+    {
+      "id": "253174250",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/253174250",
+      "author": "",
+      "text": "你眼中的Python大牛，应该都看过这些书 我的专栏，可以关注以下哦！我整理的一些python学习书籍，可以看以下",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 52,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从专栏书单选读",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "编程书单"
+      ]
+    },
+    {
+      "id": "1787555030",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1787555030",
+      "author": "",
+      "text": "你好，作为编码10多年程序员，10几年前接触 C/C++语言，后续又接触了Python语言，下面结合自身经历，谈下我的看法，希望对你学习Python有所帮助。 个人认为系统学习Python大体上可分为四大块，如下图： [图片] 基础知识的全面扫盲其实，Python基础知识点非常丰富，就像 C, C++语言一样，Python语言也含有数据类型、变量定义等，这里罗列部分Python知识点，包括但不限于： 数据类型(Numbers（数字）、String（字符串）、List（列表）、Tu…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 201,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从数据类型起步",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "数据类型",
+        "变量定义"
+      ]
+    },
+    {
+      "id": "648927783",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/648927783",
+      "author": "",
+      "text": "“大多数优秀的程序员从事编程工作，不是因为期望获得报酬或得到公众的称赞，而是因为编程是件有趣的事儿。” ——林纳斯·托瓦兹（Linus Torvalds）推荐理由《Python编程无师自通》的作者便是一名自学成才的程序员，经过一年的自学，掌握了编程技能并在eBay找到了一份软件工程师的工作。本书是作者结合个人经验写作而成，旨在帮助读者从外行成长为一名专业的Python程序员。 读这本书之前你一定要看这一段本书不仅是教你如何使用…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 195,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "读自学者的入行书",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "Python编程无师自通",
+        "求职经历"
+      ]
+    },
+    {
+      "id": "574882088",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/574882088",
+      "author": "",
+      "text": "不想复制粘贴内容了，刚回答了类似的问题： 应该怎样学习python？ 可以参考。",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 34,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "转读同类问答",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "自学问答"
+      ]
+    },
+    {
+      "id": "2378051187",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2378051187",
+      "author": "",
+      "text": "系统的学习方法来了！！！ 很多人搞不清楚学Python的方向，不同目的，你学习的侧重点和难易程度都不同，必须要有针对性、选择性地学！这样也能提高你自己的学习效率。 想要学习Python，首选先问自己： 为什么要学习Python？是爬虫？数据分析？还是开发？ 另外在你学习Python之前，可以先收集一些资料，接着找一些大佬带你入门，少走很多弯路，我把之前入门时找师傅的群推荐给大家吧。 下面卡片进入python学习交流群添加管理获取…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 191,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "按方向找人带学",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "方向选择",
+        "学习伙伴"
+      ]
+    },
+    {
+      "id": "2426527112",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2426527112",
+      "author": "",
+      "text": "该问题下已经有很多不错的回答了！ 有一个问题就是， 许多回答涉及的内容太多，全学完，估计得花费个十几年。而且，内容多有重复，适合收藏，却不适合真的学习。作为资深的软件行业从业者，也作为多本编程类书籍的作者。也不分享自己的笔记，也不给大家整理资料了。而是给大家 推荐业界经典的四本书，一定能够让你熟练地掌握Python的编程，并且有一定的实践能力。注意，这里推荐的都是经典书籍，没有我的书籍，也没有任何广告。 …",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 180,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "只挑四本经典",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "经典书籍",
+        "精简书单"
+      ]
+    },
+    {
+      "id": "393169342",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/393169342",
+      "author": "",
+      "text": "第一 学习方向：python应用方向很多，必须明确学习方向想全栈开发：就是web应用开发，是用来写网站后台的数据分析：就是做大数据分析的，数据量级起码是千万级别的，做的是大数据分析网络爬虫：其实属于数据分析的部分，就是获取数据源的方式。不管是阿拉伯数据还是说字符串，都是数据的一种。经常试试需要讲某些指标量化成数据据。机器学习：这也是python最有魅力的地方，善于做图形分析，算法建模等等。所以python在人工智能，…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 191,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "选后端还是数据",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "网站后台",
+        "数据采集",
+        "机器学习"
+      ]
+    },
+    {
+      "id": "158307605",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/158307605",
+      "author": "",
+      "text": "我是自学的Python。从对Python一无所知，到在博客上写Python相关的系列文章（Python快速教程），前后有将近三年的时间。期间有不少门槛，但也充满乐趣。乐趣是自学的最大动力。Python是一个容易编写，又功能强大的动态语言。使用Python，可以在短短几行内实现相当强大的功能。通过自己写一些小程序，迅速的看到效果，发现问题，这是学习Python最便利的地方。在学习Python之前，可以了解一下Python的特点和设计理念(Python简史)。…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 209,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从自学到写教程",
+      "group": "个人自学与转行经历",
+      "tags": [
+        "编程博客",
+        "小程序"
+      ]
+    },
+    {
+      "id": "569974113",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/569974113",
+      "author": "",
+      "text": "系统学习Python，我的建议是依靠专业书籍进行知识框架的梳理，然后挑选几套内容全、品质高的视频教程合集进行辅助和提升学习。工具书的内容是多而零散的，视频教程的生动讲解加之具有代表性的项目练习，能让我们将理论与实践相结合，提升独立项目开发能力，对晦涩生硬的理论和概念加深了解。 所以，关于学习Python的建议，我主要从视频教程学习角度为大家提供一定的参考，内容涉及Python基础、Linux和数据库、Python web开发、Py…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 200,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "用书搭框架再实操",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "知识框架",
+        "视频教程",
+        "项目练习"
+      ]
+    },
+    {
+      "id": "2620977613",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2620977613",
+      "author": "",
+      "text": "熟练掌握一门语言，一般要熟悉以下几个方面： 语言的设计原理、设计思想、开发、调试及相关工具语言的用法、高级用法、语法糖、常见的框架、库和模块语言的编码风格规范所以比较常见的学习路线是： 初阶粗略地阅读一些介绍性的教程，对语言的设计思想有个大致的了解。比如W3school、菜鸟教程。刷一些简单的算法题，熟悉这门语言的一些基本语法。Leetcode easy就行，用Python语言刷，熟练一下Python基本语法和数据结构。中阶开始…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 194,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "以简单算法题练手",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "LeetCode",
+        "语法练习",
+        "数据结构"
+      ]
+    },
+    {
+      "id": "2427886894",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2427886894",
+      "author": "",
+      "text": "这是我在知乎看到的，我蛮认同的方法： （作者：蓝桥云课） 1.明确你的学习目标。 Python 目前的应用领域比较广泛，为了不浪费时间，我们在开始学习之前，需要明确自己的学习目标，将所有精力集中在自己想要完成的事情上。目前 Python 的主要方向分为：后端开发 、数据分析、网络爬虫、机器学习等。 2.针对性的制定学习计划。 确定好自己的学习目标后，我们可以根据目标整理出具体需要掌握的知识内容。根据知识内容合理的制定好学…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 182,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从目标反推计划",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "学习目标",
+        "学习计划"
+      ]
+    },
+    {
+      "id": "666161875",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/666161875",
+      "author": "",
+      "text": "我们建议大家用知识投资的《道、法、器、术、势》五个工具来完美的执行和落地自学Python，好了，废话不多说，我们来开始： [图片] ——— 第一：道——明确目标其实很多人在学习Python之前很少想这个，因为很多人说：现在Python很火呀，所以我么需要学。这个其实跟你自己没有什么关系，例如：你曾经想做一个网站不会开发，现在可以做了，现在Python很火并且你也要学来找工作，未来Python很火，我具备了Python的技能会不错。 …",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 185,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "从要做的事定目标",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "学习目标",
+        "道法器术势"
+      ]
+    },
+    {
+      "id": "2168529228",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2168529228",
+      "author": "",
+      "text": "学习一门编程语言的过程就像大家读大学一样。先经过本科的基础性教育，然后在研究生和博士生阶段选择一个特定的方向钻研。 具体到学Python的路径也是一样。 Python基础知识学习首先你需要学习 Python 的基础知识，基础决定上层建筑，如果你不了解基础知识，你就没有根基，上面的一切都是浮云。 基础知识学习的话，选择一个靠谱的平台就行了，只要讲解得好，把基础知识点都覆盖到就行： 从 0 学习 Python 0 - 120 大合集总结 当然…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 193,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "先打基础再分科",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "基础课程",
+        "方向选择"
+      ]
+    },
+    {
+      "id": "116435864145",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/116435864145",
+      "author": "",
+      "text": "Python的好处是它巨大的生态，但是从海量工具中挑选好用的也是一个费时费力的工作。本文尝试为您挑选2025年必知工具。本人谓之「2025超现代Python工具链」——这组工具正在重新定义Python开发范式。 Python 3.11首先就是Python版本的选择。 Python 3.11 和 3.12 都带来了性能提升。我们选择使用 3.11，因为 3.12 仍然有些不稳定，某些流行的数据科学库可能存在兼容性问题。 编程的大部分时间都在阅读和处理错误消息——错误消息…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 205,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "按兼容性选版本",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "版本选择",
+        "库兼容性"
+      ]
+    },
+    {
+      "id": "2073401331277217967",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2073401331277217967",
+      "author": "",
+      "text": "普通人Python自学正确顺序！别再瞎学走弯路😭 当初刚决定自学Python的时候，网上教程铺天盖地，东看一点西学一点，折腾半个月连完整代码都写不出来，越学越焦虑。 [图片] 踩了无数坑之后整理出一套循序渐进的学习路线，零基础直接照着走，效率翻倍，自学最快的方式没有之一✅ 第一阶段：基础打底（3-5天） 不用上来就啃复杂项目，先把地基打牢。 认识编辑器、基础语法、变量、数据类型，列表字典字符串是重中之重。 不用死记硬背所有函…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 183,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "先练列表和字典",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "列表",
+        "字典",
+        "字符串"
+      ]
+    },
+    {
+      "id": "1814034341",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/1814034341",
+      "author": "",
+      "text": "对于一个零基础初学编程的人来说，从python开始是一个非常不错的选择，因为python封装的特别好，几行代码可以实现很多功能，理解起来也比较容易。 而且现在很多学校都已经将Python作为入门的编程语言了，在目前特别火的机器学习、人工智能领域，Python可以说是标配的编程语言。 所以我由浅入深的整理了一些Python的资源和路线，建议从前往后阅读，看完之后肯定对你有帮助！ Python基础 Python基础01 安装Python Python基础02 第…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 212,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "封装降低入门门槛",
+      "group": "语言用途与就业方向",
+      "tags": [
+        "语言封装",
+        "入门语言"
+      ]
+    },
+    {
+      "id": "3054670798",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/3054670798",
+      "author": "",
+      "text": "ChatGPT最近真的是火到出圈，各路专家各种分析这会颠覆所有行业，国内各种追赶品层出不穷。这东西真的有那么厉害吗？真的对得起大家对它的吹捧吗？ 百看不如一试，我决定用ChatGPT用来教我学习Python。 最终使用下来，效果远远超出我的预期！网上的好几千块钱的编程课程，可以统统扔进垃圾桶了。 因为大陆使用ChatGPT需要魔法，我找到了一个快速稳定的网站 https://chat.mianfei.pro/ ，注册了就能用。正片开始。虽然Python的威名远扬…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 207,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "跟GPT学编程",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "ChatGPT",
+        "对话辅导"
+      ]
+    },
+    {
+      "id": "2292806754",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2292806754",
+      "author": "",
+      "text": "推荐两个资源。 如果你英文好，又是刚入门。那极力推荐伯克利大学cs61a，该课程以 SICP 为蓝本，以 python 为教学语言，是极佳的编程和python入门的课程。 CS 61A Fall 2021 如果你有地铁读书习惯，那推荐网上的 Python3 cookbook 中文版，每次一小节。我当时利用地铁上班时间几个月看完的，可以说是初窥门径，还是用Python写了一个类 MapReduce 批处理框架。 Python Cookbook 3rd Edition Documentation 下面是当时做的一些笔记： …",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 226,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "通勤读编程食谱",
+      "group": "书籍课程与参考资料",
+      "tags": [
+        "CS61A",
+        "Python Cookbook",
+        "MapReduce"
+      ]
+    },
+    {
+      "id": "2228396595",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/2228396595",
+      "author": "",
+      "text": "对于零基础的初学者最迷茫的是不知道怎样开始学习，建议采用视频+书籍的方式进行学习。看视频学习可以迅速掌握编程的基础语法，边看视频边敲代码可以快速入门熟练语法。看书学习并不是要整本书都看，可以把书放到手边当遇到不懂的地方可以当作工具书来用，今天分享下Python学习路线 [图片] [图片] 系统地自学Python分为以下五个阶段： 一、Python基础阶段 掌握python脚本、python界面编程能力、数据库、基本爬虫、多线程多进程开发能力，可以…",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 202,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "边看边敲书备查",
+      "group": "入门次序与学习路线",
+      "tags": [
+        "视频跟练",
+        "工具书"
+      ]
+    },
+    {
+      "id": "462237547",
+      "questionId": "29138020",
+      "questionTitle": "如何系统地自学 Python?",
+      "url": "https://www.zhihu.com/question/29138020/answer/462237547",
+      "author": "",
+      "text": "这问题问的。很简单，如果你没有编程经验，买本老鼠书看，把上面的习题全部做一遍，基本上你的Python基础没啥问题了。剩下的是经验。慢慢积累就是。",
+      "votes": null,
+      "answerSource": "问题回答摘要",
+      "charCount": 64,
+      "lengthIsLowerBound": true,
+      "views": null,
+      "caption": "做完老鼠书习题",
+      "group": "练习项目与动手方法",
+      "tags": [
+        "老鼠书",
+        "课后习题"
+      ]
+    }
+  ],
+  "fetchedAt": "2026-12-05T09:28:40+00:00",
+  "scan": {
+    "pages": 2,
+    "partial": true,
+    "stopReason": "limit",
+    "limit": 100,
+    "apiAnswerCount": 100,
+    "retainedAnswerCount": 100,
+    "excludedAnswerCount": 0,
+    "totalSource": "未提供"
+  },
+  "source": "知乎开放平台 · 随插件保存的回答快照",
+  "sourceKind": "snapshot",
+  "scanCount": 100,
+  "provenance": {
+    "excerpt": "知乎官方问题回答分页与同题回答搜索摘要",
+    "metrics": "赞同数来自匹配的原文链接，以 votesCapturedAt 为准",
+    "capturedAt": "2026-12-05T09:28:40+00:00"
+  },
+  "curation": {
+    "method": "逐条按原始摘录整理",
+    "excludedIds": [],
+    "previousAiLabeledCount": 16,
+    "previousAnalysisModel": "zhida-fast-1p5"
+  }
+}
